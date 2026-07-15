@@ -1,0 +1,36 @@
+@reference '../index.css';
+
+.movie-card{
+  max-height: 12em;
+  width: 10em;
+}
+.MoviePoster{
+  height: 6em;
+  width: 10em;
+}
+.WatchlistMoviePoster{
+  height: 5em;
+  width: 3em;
+}
+
+.watchlist-status{
+  font-size: 8px;
+  @apply font-medium px-2 py-1 rounded-md;
+}
+
+.movie-card:hover {
+  transform: scale(1.05);
+  transition: transform 0.3s ease-in-out;
+}
+.WatchlistStrip:hover {
+  transform: scale(1.02);
+  transition: transform 0.3s ease-in-out;
+}
+
+.btn-watch{
+  @apply bg-green-100 text-green-800;
+}
+
+.btn-to-watch{
+  @apply bg-amber-100 text-amber-900;
+}

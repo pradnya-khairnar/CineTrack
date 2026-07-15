@@ -1,0 +1,30 @@
+import { useState,useContext } from 'react';
+import MovieCard from '../components/MovieCard';
+import SearchBar from '../components/SearchBar';
+import useMovieSearch from '../hooks/useMovieSearch';
+import Watchlist from './Watchlist';
+import { ListContext } from '../context/ListContext';
+import GenreFilter from '../components/Genre';
+import Header from '../components/Header'
+    
+export default function Home() {
+  const { state } = useContext(ListContext);
+  const [searchTerm, setSearchTerm] = useState('');
+  const debouncedSearchTerm = useMovieSearch(searchTerm,500);
+  const filteredMovies = state.Movies.filter(movie => movie.title.toLowerCase().includes(debouncedSearchTerm.toLowerCase()));
+ 
+  return (
+    <div className="home">
+      <Header />
+      <SearchBar searchTerm={searchTerm} setSearchTerm={setSearchTerm} />
+      <GenreFilter />
+      <h1 className="pl-4 text-xs text-gray-600 tracking-wide">TRENDING THIS WEEK</h1>
+      <div className="movie-list p-2 pb-6 mx-2 border-b border-gray-200 grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-4">
+          {filteredMovies.map(movie => (
+            <MovieCard key={movie.id} movie={movie}/>
+          ))}
+      </div>
+      <Watchlist />
+    </div>
+  );
+}

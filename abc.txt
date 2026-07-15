@@ -1,0 +1,624 @@
+default	14:16:18.712248+0530	runningboardd	Assertion 148-141-3643 (target:[osservice<com.apple.Spotlight(501)>:395]) will be created as active
+default	14:16:18.712907+0530	runningboardd	Acquiring assertion targeting [osservice<com.apple.Spotlight(501)>:395] from originator [osservice<com.apple.Spotlight(501)>:395] with description <RBSAssertionDescriptor| "AppNap adapter assertion" ID:148-395-3644 target:395 attributes:[
+	<RBSAcquisitionCompletionAttribute| policy:AfterApplication>,
+	<RBSDomainAttribute| domain:"com.apple.appnap" name:"Enable" sourceEnvironment:"(null)">,
+	<RBSDomainAttribute| domain:"com.apple.appnap" name:"PreventTimerThrottleTier4" sourceEnvironment:"(null)">
+	]>
+default	14:16:18.713109+0530	runningboardd	Assertion 148-395-3644 (target:[osservice<com.apple.Spotlight(501)>:395]) will be created as active
+default	14:16:18.713771+0530	runningboardd	[osservice<com.apple.Spotlight(501)>:395] Ignoring jetsam update because this process is not memory-managed
+default	14:16:18.713886+0530	runningboardd	[osservice<com.apple.Spotlight(501)>:395] Ignoring suspend because this process is not lifecycle managed
+default	14:16:18.713941+0530	heard	-[AXHeardController shutdownIfPossible]:337 BT not yet ready, delaying shutdown check
+default	14:16:18.713994+0530	runningboardd	[osservice<com.apple.Spotlight(501)>:395] Ignoring GPU update because this process is not GPU managed
+default	14:16:18.714373+0530	runningboardd	[osservice<com.apple.Spotlight(501)>:395] Ignoring memory limit update because this process is not memory-managed
+default	14:16:18.714504+0530	runningboardd	[osservice<com.apple.Spotlight(501)>:395] Skipping AppNap state - not lifecycle managed
+default	14:16:18.714610+0530	runningboardd	[osservice<com.apple.Spotlight(501)>:395] Ignoring jetsam update because this process is not memory-managed
+default	14:16:18.714704+0530	runningboardd	[osservice<com.apple.Spotlight(501)>:395] Ignoring suspend because this process is not lifecycle managed
+default	14:16:18.714828+0530	runningboardd	[osservice<com.apple.Spotlight(501)>:395] Ignoring GPU update because this process is not GPU managed
+default	14:16:18.714941+0530	runningboardd	[osservice<com.apple.Spotlight(501)>:395] Ignoring memory limit update because this process is not memory-managed
+default	14:16:18.714977+0530	runningboardd	[osservice<com.apple.Spotlight(501)>:395] Skipping AppNap state - not lifecycle managed
+default	14:16:18.715723+0530	runningboardd	Invalidating assertion 148-395-3600 (target:[osservice<com.apple.Spotlight(501)>:395]) from originator [osservice<com.apple.Spotlight(501)>:395]
+default	14:16:18.716017+0530	runningboardd	Acquiring assertion targeting [osservice<com.apple.SystemUIServer.agent(501)>:391] from originator [osservice<com.apple.WindowServer(88)>:141] with description <RBSAssertionDescriptor| "AppVisible" ID:148-141-3645 target:391 attributes:[
+	<RBSDomainAttribute| domain:"com.apple.appnap" name:"AppVisible" sourceEnvironment:"(null)">,
+	<RBSAcquisitionCompletionAttribute| policy:AfterApplication>
+	]>
+default	14:16:18.716131+0530	runningboardd	Assertion 148-141-3645 (target:[osservice<com.apple.SystemUIServer.agent(501)>:391]) will be created as active
+default	14:16:18.716952+0530	runningboardd	[osservice<com.apple.SystemUIServer.agent(501)>:391] Ignoring jetsam update because this process is not memory-managed
+default	14:16:18.717021+0530	runningboardd	[osservice<com.apple.SystemUIServer.agent(501)>:391] Ignoring suspend because this process is not lifecycle managed
+default	14:16:18.717075+0530	runningboardd	[osservice<com.apple.SystemUIServer.agent(501)>:391] Ignoring GPU update because this process is not GPU managed
+default	14:16:18.717154+0530	runningboardd	[osservice<com.apple.SystemUIServer.agent(501)>:391] Ignoring memory limit update because this process is not memory-managed
+default	14:16:18.717185+0530	runningboardd	[osservice<com.apple.SystemUIServer.agent(501)>:391] Skipping AppNap state - not lifecycle managed
+default	14:16:18.747087+0530	runningboardd	Acquiring assertion targeting [osservice<com.apple.TextInputMenuAgent(501)>:2033] from originator [osservice<com.apple.WindowServer(88)>:141] with description <RBSAssertionDescriptor| "AppVisible" ID:148-141-3646 target:2033 attributes:[
+	<RBSDomainAttribute| domain:"com.apple.appnap" name:"AppVisible" sourceEnvironment:"(null)">,
+	<RBSAcquisitionCompletionAttribute| policy:AfterApplication>
+	]>
+default	14:16:18.747328+0530	runningboardd	Assertion 148-141-3646 (target:[osservice<com.apple.TextInputMenuAgent(501)>:2033]) will be created as active
+default	14:16:18.748682+0530	runningboardd	Acquiring assertion targeting [app<application.com.apple.Terminal.1152921500311912225.1152921500311912230(501)>:385] from originator [app<application.com.apple.Terminal.1152921500311912225.1152921500311912230(501)>:385] with description <RBSAssertionDescriptor| "AppNap adapter assertion" ID:148-385-3647 target:385 attributes:[
+	<RBSAcquisitionCompletionAttribute| policy:AfterApplication>,
+	<RBSDomainAttribute| domain:"com.apple.appnap" name:"Enable" sourceEnvironment:"(null)">,
+	<RBSDomainAttribute| domain:"com.apple.appnap" name:"PreventTimerThrottleTier4" sourceEnvironment:"(null)">
+	]>
+default	14:16:18.749188+0530	runningboardd	Assertion 148-385-3647 (target:[app<application.com.apple.Terminal.1152921500311912225.1152921500311912230(501)>:385]) will be created as active
+default	14:16:18.750044+0530	runningboardd	[osservice<com.apple.TextInputMenuAgent(501)>:2033] Ignoring jetsam update because this process is not memory-managed
+default	14:16:18.751087+0530	runningboardd	[osservice<com.apple.TextInputMenuAgent(501)>:2033] Ignoring suspend because this process is not lifecycle managed
+default	14:16:18.751260+0530	runningboardd	[osservice<com.apple.TextInputMenuAgent(501)>:2033] Ignoring GPU update because this process is not GPU managed
+default	14:16:18.751375+0530	runningboardd	[osservice<com.apple.TextInputMenuAgent(501)>:2033] Ignoring memory limit update because this process is not memory-managed
+default	14:16:18.751441+0530	runningboardd	[osservice<com.apple.TextInputMenuAgent(501)>:2033] Skipping AppNap state - not lifecycle managed
+default	14:16:18.751518+0530	runningboardd	[app<application.com.apple.Terminal.1152921500311912225.1152921500311912230(501)>:385] Ignoring jetsam update because this process is not memory-managed
+default	14:16:18.750886+0530	runningboardd	Calculated state for app<application.com.apple.Terminal.1152921500311912225.1152921500311912230(501)>: running-active (role: UserInteractiveNonFocal)
+default	14:16:18.751574+0530	runningboardd	[app<application.com.apple.Terminal.1152921500311912225.1152921500311912230(501)>:385] Ignoring suspend because this process is not lifecycle managed
+default	14:16:18.751658+0530	runningboardd	[app<application.com.apple.Terminal.1152921500311912225.1152921500311912230(501)>:385] Ignoring GPU update because this process is not GPU managed
+default	14:16:18.751775+0530	runningboardd	[app<application.com.apple.Terminal.1152921500311912225.1152921500311912230(501)>:385] Ignoring memory limit update because this process is not memory-managed
+default	14:16:18.752872+0530	runningboardd	Acquiring assertion targeting [app<application.com.apple.Terminal.1152921500311912225.1152921500311912230(501)>:385] from originator [osservice<com.apple.WindowServer(88)>:141] with description <RBSAssertionDescriptor| "AppVisible" ID:148-141-3648 target:385 attributes:[
+	<RBSDomainAttribute| domain:"com.apple.appnap" name:"AppVisible" sourceEnvironment:"(null)">,
+	<RBSAcquisitionCompletionAttribute| policy:AfterApplication>
+	]>
+default	14:16:18.752973+0530	runningboardd	Assertion 148-141-3648 (target:[app<application.com.apple.Terminal.1152921500311912225.1152921500311912230(501)>:385]) will be created as active
+default	14:16:18.753597+0530	runningboardd	Invalidating assertion 148-385-3599 (target:[app<application.com.apple.Terminal.1152921500311912225.1152921500311912230(501)>:385]) from originator [app<application.com.apple.Terminal.1152921500311912225.1152921500311912230(501)>:385]
+default	14:16:18.753792+0530	runningboardd	[app<application.com.apple.Terminal.1152921500311912225.1152921500311912230(501)>:385] Ignoring jetsam update because this process is not memory-managed
+default	14:16:18.753832+0530	runningboardd	[app<application.com.apple.Terminal.1152921500311912225.1152921500311912230(501)>:385] Ignoring suspend because this process is not lifecycle managed
+default	14:16:18.753875+0530	runningboardd	[app<application.com.apple.Terminal.1152921500311912225.1152921500311912230(501)>:385] Ignoring GPU update because this process is not GPU managed
+default	14:16:18.753895+0530	runningboardd	Calculated state for app<application.com.apple.Terminal.1152921500311912225.1152921500311912230(501)>: running-active (role: UserInteractiveNonFocal)
+default	14:16:18.753935+0530	runningboardd	[app<application.com.apple.Terminal.1152921500311912225.1152921500311912230(501)>:385] Ignoring memory limit update because this process is not memory-managed
+default	14:16:18.758296+0530	runningboardd	Acquiring assertion targeting [app<application.com.apple.Terminal.1152921500311912225.1152921500311912230(501)>:385] from originator [osservice<com.apple.WindowServer(88)>:141] with description <RBSAssertionDescriptor| "AppDrawing" ID:148-141-3649 target:385 attributes:[
+	<RBSDomainAttribute| domain:"com.apple.appnap" name:"AppDrawing" sourceEnvironment:"(null)">,
+	<RBSAcquisitionCompletionAttribute| policy:AfterApplication>
+	]>
+default	14:16:18.758435+0530	runningboardd	Assertion 148-141-3649 (target:[app<application.com.apple.Terminal.1152921500311912225.1152921500311912230(501)>:385]) will be created as active
+default	14:16:18.759170+0530	runningboardd	Calculated state for app<application.com.apple.Terminal.1152921500311912225.1152921500311912230(501)>: running-active (role: UserInteractiveNonFocal)
+default	14:16:18.759505+0530	runningboardd	[app<application.com.apple.Terminal.1152921500311912225.1152921500311912230(501)>:385] Ignoring jetsam update because this process is not memory-managed
+default	14:16:18.759545+0530	runningboardd	[app<application.com.apple.Terminal.1152921500311912225.1152921500311912230(501)>:385] Ignoring suspend because this process is not lifecycle managed
+default	14:16:18.759704+0530	runningboardd	[app<application.com.apple.Terminal.1152921500311912225.1152921500311912230(501)>:385] Ignoring GPU update because this process is not GPU managed
+default	14:16:18.759840+0530	runningboardd	[app<application.com.apple.Terminal.1152921500311912225.1152921500311912230(501)>:385] Ignoring memory limit update because this process is not memory-managed
+default	14:16:18.759924+0530	runningboardd	[app<application.com.apple.Terminal.1152921500311912225.1152921500311912230(501)>:385] Set AppNap state: <RBMutableProcessAppNapState|0x7fd96029e110 enabled:Y active:N socket:N disk:N priority:N cpu:N timer:Tier0>
+default	14:16:18.761967+0530	runningboardd	Acquiring assertion targeting [app<application.com.apple.Terminal.1152921500311912225.1152921500311912230(501)>:385] from originator [app<application.com.apple.Terminal.1152921500311912225.1152921500311912230(501)>:385] with description <RBSAssertionDescriptor| "AppNap adapter assertion" ID:148-385-3650 target:385 attributes:[
+	<RBSAcquisitionCompletionAttribute| policy:AfterApplication>,
+	<RBSDomainAttribute| domain:"com.apple.appnap" name:"Enable" sourceEnvironment:"(null)">,
+	<RBSDomainAttribute| domain:"com.apple.appnap" name:"Inactive" sourceEnvironment:"(null)">,
+	<RBSDomainAttribute| domain:"com.apple.appnap" name:"PreventDiskThrottle" sourceEnvironment:"(null)">,
+	<RBSDomainAttribute| domain:"com.apple.appnap" name:"PreventSuppressedCPU" sourceEnvironment:"(null)">,
+	<RBSDomainAttribute| domain:"com.apple.appnap" name:"PreventLowPriorirtyCPU" sourceEnvironment:"(null)">,
+	<RBSDomainAttribute| domain:"com.apple.appnap" name:"PreventBackgroundSockets" sourceEnvironment:"(null)">,
+	<RBSDomainAttribute| domain:"com.apple.appnap" name:"PreventTime<…>
+default	14:16:18.762151+0530	runningboardd	Assertion 148-385-3650 (target:[app<application.com.apple.Terminal.1152921500311912225.1152921500311912230(501)>:385]) will be created as active
+default	14:16:18.763084+0530	runningboardd	[app<application.com.apple.Terminal.1152921500311912225.1152921500311912230(501)>:385] Ignoring jetsam update because this process is not memory-managed
+default	14:16:18.763111+0530	runningboardd	Calculated state for app<application.com.apple.Terminal.1152921500311912225.1152921500311912230(501)>: running-active (role: UserInteractiveNonFocal)
+default	14:16:18.763124+0530	runningboardd	[app<application.com.apple.Terminal.1152921500311912225.1152921500311912230(501)>:385] Ignoring suspend because this process is not lifecycle managed
+default	14:16:18.763159+0530	runningboardd	[app<application.com.apple.Terminal.1152921500311912225.1152921500311912230(501)>:385] Ignoring GPU update because this process is not GPU managed
+default	14:16:18.763392+0530	runningboardd	[app<application.com.apple.Terminal.1152921500311912225.1152921500311912230(501)>:385] Ignoring memory limit update because this process is not memory-managed
+default	14:16:18.764271+0530	runningboardd	Invalidating assertion 148-385-3647 (target:[app<application.com.apple.Terminal.1152921500311912225.1152921500311912230(501)>:385]) from originator [app<application.com.apple.Terminal.1152921500311912225.1152921500311912230(501)>:385]
+default	14:16:18.780249+0530	WindowServer	<private> updated window 131 from "occluded" to "visible".
+default	14:16:18.780308+0530	WindowServer	<private> overall window state is now "visible"
+default	14:16:18.781378+0530	runningboardd	Acquiring assertion targeting [app<application.com.apple.Terminal.1152921500311912225.1152921500311912230(501)>:385] from originator [osservice<com.apple.WindowServer(88)>:141] with description <RBSAssertionDescriptor| "FUSBProcessWindowState: visible" ID:148-141-3651 target:385 attributes:[
+	<RBSDomainAttribute| domain:"com.apple.fuseboard" name:"Visible" sourceEnvironment:"(null)">,
+	<RBSAcquisitionCompletionAttribute| policy:AfterApplication>
+	]>
+default	14:16:18.781687+0530	runningboardd	Assertion 148-141-3651 (target:[app<application.com.apple.Terminal.1152921500311912225.1152921500311912230(501)>:385]) will be created as active
+default	14:16:18.782514+0530	runningboardd	[app<application.com.apple.Terminal.1152921500311912225.1152921500311912230(501)>:385] Ignoring jetsam update because this process is not memory-managed
+default	14:16:18.782536+0530	runningboardd	Calculated state for app<application.com.apple.Terminal.1152921500311912225.1152921500311912230(501)>: running-active (role: UserInteractiveNonFocal)
+default	14:16:18.782574+0530	runningboardd	[app<application.com.apple.Terminal.1152921500311912225.1152921500311912230(501)>:385] Ignoring suspend because this process is not lifecycle managed
+default	14:16:18.782619+0530	runningboardd	[app<application.com.apple.Terminal.1152921500311912225.1152921500311912230(501)>:385] Ignoring GPU update because this process is not GPU managed
+default	14:16:18.783006+0530	runningboardd	[app<application.com.apple.Terminal.1152921500311912225.1152921500311912230(501)>:385] Ignoring memory limit update because this process is not memory-managed
+default	14:16:18.786787+0530	runningboardd	Invalidating assertion 148-141-3636 (target:[app<application.com.apple.Terminal.1152921500311912225.1152921500311912230(501)>:385]) from originator [osservice<com.apple.WindowServer(88)>:141]
+default	14:16:18.787092+0530	runningboardd	[osservice<com.apple.Spotlight(501)>:395] Ignoring jetsam update because this process is not memory-managed
+default	14:16:18.787134+0530	runningboardd	[osservice<com.apple.Spotlight(501)>:395] Ignoring suspend because this process is not lifecycle managed
+default	14:16:18.787179+0530	runningboardd	[osservice<com.apple.Spotlight(501)>:395] Ignoring GPU update because this process is not GPU managed
+default	14:16:18.787251+0530	runningboardd	Calculated state for app<application.net.whatsapp.WhatsApp.29553578.29553584(501)>: running-active (role: UserInteractiveNonFocal)
+default	14:16:18.787260+0530	runningboardd	[osservice<com.apple.Spotlight(501)>:395] Ignoring memory limit update because this process is not memory-managed
+default	14:16:18.787338+0530	runningboardd	[osservice<com.apple.Spotlight(501)>:395] Skipping AppNap state - not lifecycle managed
+default	14:16:18.787481+0530	runningboardd	[app<application.net.whatsapp.WhatsApp.29553578.29553584(501)>:382] set Memory Limits to Soft Inactive (0)
+default	14:16:18.787600+0530	runningboardd	[app<application.com.apple.Terminal.1152921500311912225.1152921500311912230(501)>:385] Ignoring jetsam update because this process is not memory-managed
+default	14:16:18.787724+0530	runningboardd	[app<application.com.apple.Terminal.1152921500311912225.1152921500311912230(501)>:385] Ignoring suspend because this process is not lifecycle managed
+default	14:16:18.787894+0530	WindowServer	Received state update for 382
+default	14:16:18.787836+0530	runningboardd	[app<application.com.apple.Terminal.1152921500311912225.1152921500311912230(501)>:385] Ignoring GPU update because this process is not GPU managed
+default	14:16:18.788039+0530	UIKitSystem	Received state update for 382
+default	14:16:18.788017+0530	runningboardd	Calculated state for app<application.com.apple.Terminal.1152921500311912225.1152921500311912230(501)>: running-active (role: UserInteractiveNonFocal)
+default	14:16:18.788125+0530	runningboardd	[app<application.com.apple.Terminal.1152921500311912225.1152921500311912230(501)>:385] Ignoring memory limit update because this process is not memory-managed
+default	14:16:18.789244+0530	PerfPowerServices	Received state update for 382
+default	14:16:18.789791+0530	nsurlsessiond	Received state update for 382
+default	14:16:18.895112+0530	runningboardd	[app<application.com.apple.Terminal.1152921500311912225.1152921500311912230(501)>:385] Ignoring jetsam update because this process is not memory-managed
+default	14:16:18.895128+0530	runningboardd	Calculated state for app<application.com.apple.Terminal.1152921500311912225.1152921500311912230(501)>: running-active (role: UserInteractiveNonFocal)
+default	14:16:18.895282+0530	runningboardd	[app<application.com.apple.Terminal.1152921500311912225.1152921500311912230(501)>:385] Ignoring suspend because this process is not lifecycle managed
+default	14:16:18.895858+0530	runningboardd	[app<application.com.apple.Terminal.1152921500311912225.1152921500311912230(501)>:385] Ignoring GPU update because this process is not GPU managed
+default	14:16:18.897015+0530	runningboardd	[app<application.com.apple.Terminal.1152921500311912225.1152921500311912230(501)>:385] Ignoring memory limit update because this process is not memory-managed
+default	14:16:19.193396+0530	runningboardd	Acquiring assertion targeting [osservice<com.apple.controlcenter(501)>:389] from originator [osservice<com.apple.WindowServer(88)>:141] with description <RBSAssertionDescriptor| "AppDrawing" ID:148-141-3652 target:389 attributes:[
+	<RBSDomainAttribute| domain:"com.apple.appnap" name:"AppDrawing" sourceEnvironment:"(null)">,
+	<RBSAcquisitionCompletionAttribute| policy:AfterApplication>
+	]>
+default	14:16:19.193563+0530	runningboardd	Assertion 148-141-3652 (target:[osservice<com.apple.controlcenter(501)>:389]) will be created as active
+default	14:16:19.195167+0530	runningboardd	[osservice<com.apple.controlcenter(501)>:389] Ignoring jetsam update because this process is not memory-managed
+default	14:16:19.195735+0530	runningboardd	[osservice<com.apple.controlcenter(501)>:389] Ignoring suspend because this process is not lifecycle managed
+default	14:16:19.196047+0530	runningboardd	[osservice<com.apple.controlcenter(501)>:389] Ignoring GPU update because this process is not GPU managed
+default	14:16:19.197551+0530	launchservicesd	SETFRONT: pid=385 asn=0x-0x10010 foreground=1 oldFrontPid=392 oldFrontASN=0x-0x106522
+default	14:16:19.196959+0530	runningboardd	[osservice<com.apple.controlcenter(501)>:389] Ignoring memory limit update because this process is not memory-managed
+default	14:16:19.197232+0530	runningboardd	[osservice<com.apple.controlcenter(501)>:389] Skipping AppNap state - not lifecycle managed
+default	14:16:19.199747+0530	bluetoothd	SystemSettings Foreground App now changed : <private>
+default	14:16:19.199729+0530	WindowServer	Process now frontmost: <private>
+default	14:16:19.198818+0530	runningboardd	Acquiring assertion targeting [app<application.com.apple.Terminal.1152921500311912225.1152921500311912230(501)>:385] from originator [osservice<com.apple.coreservices.launchservicesd>:112] with description <RBSAssertionDescriptor| "frontmost:385" ID:148-112-3653 target:385 attributes:[
+	<RBSDomainAttribute| domain:"com.apple.launchservicesd" name:"RoleUserInteractiveFocal" sourceEnvironment:"(null)">
+	]>
+default	14:16:19.200299+0530	runningboardd	Assertion 148-112-3653 (target:[app<application.com.apple.Terminal.1152921500311912225.1152921500311912230(501)>:385]) will be created as active
+default	14:16:19.200784+0530	runningboardd	Invalidating assertion 148-141-3645 (target:[osservice<com.apple.SystemUIServer.agent(501)>:391]) from originator [osservice<com.apple.WindowServer(88)>:141]
+default	14:16:19.201404+0530	runningboardd	Acquiring assertion targeting [app<application.com.apple.Terminal.1152921500311912225.1152921500311912230(501)>:385] from originator [osservice<com.apple.WindowServer(88)>:141] with description <RBSAssertionDescriptor| "FUSBFrontmostProcess" ID:148-141-3654 target:385 attributes:[
+	<RBSDomainAttribute| domain:"com.apple.fuseboard" name:"Frontmost" sourceEnvironment:"(null)">,
+	<RBSAcquisitionCompletionAttribute| policy:AfterApplication>
+	]>
+default	14:16:19.201756+0530	runningboardd	Assertion 148-141-3654 (target:[app<application.com.apple.Terminal.1152921500311912225.1152921500311912230(501)>:385]) will be created as active
+default	14:16:19.202827+0530	runningboardd	[app<application.com.apple.Terminal.1152921500311912225.1152921500311912230(501)>:385] Ignoring jetsam update because this process is not memory-managed
+default	14:16:19.202930+0530	runningboardd	[app<application.com.apple.Terminal.1152921500311912225.1152921500311912230(501)>:385] Ignoring suspend because this process is not lifecycle managed
+default	14:16:19.203038+0530	runningboardd	[app<application.com.apple.Terminal.1152921500311912225.1152921500311912230(501)>:385] Set darwin role to: UserInteractiveFocal
+default	14:16:19.203165+0530	runningboardd	[app<application.com.apple.Terminal.1152921500311912225.1152921500311912230(501)>:385] Ignoring GPU update because this process is not GPU managed
+default	14:16:19.199783+0530	bluetoothd	Foreground App is now <private>
+default	14:16:19.204360+0530	bluetoothd	notify Foreground app changed :<private>
+default	14:16:19.201204+0530	WindowServer	[HID] [MT] dispatchEvent Dispatching event with 2 children, _eventMask=0x63 _childEventMask=0x62 Cancel=0 Touching=1 inRange=1
+default	14:16:19.202723+0530	bird	(501) Adopting Voucher for accountID:BBDA0583-A7F0-433B-9756-5170E722B128
+default	14:16:19.203229+0530	runningboardd	Calculated state for app<application.com.apple.Terminal.1152921500311912225.1152921500311912230(501)>: running-active (role: UserInteractiveFocal)
+default	14:16:19.203229+0530	bird	(501) AllKeys is:BBDA0583-A7F0-433B-9756-5170E722B128
+default	14:16:19.203308+0530	bird	(501) has Cache key and its value is:<UMUserPersonaContext: 0x7fadfd806ca0>
+default	14:16:19.203397+0530	runningboardd	[app<application.com.apple.Terminal.1152921500311912225.1152921500311912230(501)>:385] Ignoring memory limit update because this process is not memory-managed
+default	14:16:19.203418+0530	bird	(501) Found Cached Copy of voucher for Account:BBDA0583-A7F0-433B-9756-5170E722B128
+default	14:16:19.203629+0530	bird	(501) Cached personaVocuherDictionary is :{
+    "BBDA0583-A7F0-433B-9756-5170E722B128" = "<UMUserPersonaContext: 0x7fadfcf3de00>";
+}
+default	14:16:19.216126+0530	Terminal	order window front conditionally: 83 related: 0
+default	14:16:19.218676+0530	WindowServer	<private> updated window 62 from "occluded" to "hidden".
+default	14:16:19.208643+0530	runningboardd	Calculated state for app<application.com.apple.Terminal.1152921500311912225.1152921500311912230(501)>: running-active (role: UserInteractiveFocal)
+default	14:16:19.220923+0530	runningboardd	Acquiring assertion targeting [osservice<com.apple.SystemUIServer.agent(501)>:391] from originator [osservice<com.apple.WindowServer(88)>:141] with description <RBSAssertionDescriptor| "AppDrawing" ID:148-141-3655 target:391 attributes:[
+	<RBSDomainAttribute| domain:"com.apple.appnap" name:"AppDrawing" sourceEnvironment:"(null)">,
+	<RBSAcquisitionCompletionAttribute| policy:AfterApplication>
+	]>
+default	14:16:19.218888+0530	WindowServer	<private> updated window 61 from "occluded" to "hidden".
+default	14:16:19.218981+0530	WindowServer	<private> overall window state is now "hidden"
+default	14:16:19.220707+0530	WindowServer	<private> updated window 94 from "occluded" to "hidden".
+default	14:16:19.220920+0530	WindowServer	<private> updated window 95 from "occluded" to "hidden".
+default	14:16:19.221019+0530	WindowServer	<private> overall window state is now "hidden"
+default	14:16:19.225186+0530	WindowServer	<private> updated window 186 from "occluded" to "hidden".
+default	14:16:19.225398+0530	WindowServer	<private> updated window 176 from "occluded" to "hidden".
+default	14:16:19.225506+0530	WindowServer	<private> overall window state is now "hidden"
+default	14:16:19.221060+0530	runningboardd	Assertion 148-141-3655 (target:[osservice<com.apple.SystemUIServer.agent(501)>:391]) will be created as active
+default	14:16:19.227535+0530	runningboardd	Invalidating assertion 148-112-3631 (target:[osservice<com.apple.Finder(501)>:392]) from originator [osservice<com.apple.coreservices.launchservicesd>:112]
+default	14:16:19.227889+0530	runningboardd	Acquiring assertion targeting [osservice<com.apple.Spotlight(501)>:395] from originator [osservice<com.apple.Spotlight(501)>:395] with description <RBSAssertionDescriptor| "AppNap adapter assertion" ID:148-395-3656 target:395 attributes:[
+	<RBSAcquisitionCompletionAttribute| policy:AfterApplication>,
+	<RBSDomainAttribute| domain:"com.apple.appnap" name:"Enable" sourceEnvironment:"(null)">,
+	<RBSDomainAttribute| domain:"com.apple.appnap" name:"PreventTimerThrottleTier0" sourceEnvironment:"(null)">
+	]>
+default	14:16:19.230231+0530	runningboardd	Assertion 148-395-3656 (target:[osservice<com.apple.Spotlight(501)>:395]) will be created as active
+default	14:16:19.225794+0530	WindowServer	<private> updated window 250 from "occluded" to "hidden".
+default	14:16:19.209878+0530	runningboardd	[app<application.com.apple.Terminal.1152921500311912225.1152921500311912230(501)>:385] Ignoring jetsam update because this process is not memory-managed
+default	14:16:19.232631+0530	runningboardd	[app<application.com.apple.Terminal.1152921500311912225.1152921500311912230(501)>:385] Ignoring suspend because this process is not lifecycle managed
+default	14:16:19.226013+0530	WindowServer	<private> updated window 247 from "occluded" to "hidden".
+default	14:16:19.226103+0530	WindowServer	<private> overall window state is now "hidden"
+default	14:16:19.232665+0530	runningboardd	[app<application.com.apple.Terminal.1152921500311912225.1152921500311912230(501)>:385] Ignoring GPU update because this process is not GPU managed
+default	14:16:19.232769+0530	runningboardd	[app<application.com.apple.Terminal.1152921500311912225.1152921500311912230(501)>:385] Ignoring memory limit update because this process is not memory-managed
+default	14:16:19.232878+0530	runningboardd	[osservice<com.apple.Spotlight(501)>:395] Ignoring jetsam update because this process is not memory-managed
+default	14:16:19.233014+0530	runningboardd	[osservice<com.apple.Spotlight(501)>:395] Ignoring suspend because this process is not lifecycle managed
+default	14:16:19.234570+0530	runningboardd	[osservice<com.apple.Spotlight(501)>:395] Ignoring GPU update because this process is not GPU managed
+default	14:16:19.234764+0530	runningboardd	[osservice<com.apple.Spotlight(501)>:395] Ignoring memory limit update because this process is not memory-managed
+default	14:16:19.234913+0530	runningboardd	[osservice<com.apple.Spotlight(501)>:395] Skipping AppNap state - not lifecycle managed
+default	14:16:19.238984+0530	runningboardd	Acquiring assertion targeting [app<application.com.apple.Terminal.1152921500311912225.1152921500311912230(501)>:385] from originator [osservice<com.apple.coreservices.launchservicesd>:112] with description <RBSAssertionDescriptor| "notification:385" ID:148-112-3657 target:385 attributes:[
+	<RBSDomainAttribute| domain:"com.apple.launchservicesd" name:"LSNotification" sourceEnvironment:"(null)">
+	]>
+default	14:16:19.239289+0530	runningboardd	Assertion 148-112-3657 (target:[app<application.com.apple.Terminal.1152921500311912225.1152921500311912230(501)>:385]) will be created as active
+default	14:16:19.239670+0530	runningboardd	Invalidating assertion 148-395-3644 (target:[osservice<com.apple.Spotlight(501)>:395]) from originator [osservice<com.apple.Spotlight(501)>:395]
+default	14:16:19.240140+0530	runningboardd	Invalidating assertion 148-141-3638 (target:[app<application.net.whatsapp.WhatsApp.29553578.29553584(501)>:382]) from originator [osservice<com.apple.WindowServer(88)>:141]
+default	14:16:19.240925+0530	runningboardd	Acquiring assertion targeting [osservice<com.apple.Spotlight(501)>:395] from originator [osservice<com.apple.Spotlight(501)>:395] with description <RBSAssertionDescriptor| "AppNap adapter assertion" ID:148-395-3658 target:395 attributes:[
+	<RBSAcquisitionCompletionAttribute| policy:AfterApplication>,
+	<RBSDomainAttribute| domain:"com.apple.appnap" name:"Enable" sourceEnvironment:"(null)">,
+	<RBSDomainAttribute| domain:"com.apple.appnap" name:"Inactive" sourceEnvironment:"(null)">,
+	<RBSDomainAttribute| domain:"com.apple.appnap" name:"PreventDiskThrottle" sourceEnvironment:"(null)">,
+	<RBSDomainAttribute| domain:"com.apple.appnap" name:"PreventSuppressedCPU" sourceEnvironment:"(null)">,
+	<RBSDomainAttribute| domain:"com.apple.appnap" name:"PreventLowPriorirtyCPU" sourceEnvironment:"(null)">,
+	<RBSDomainAttribute| domain:"com.apple.appnap" name:"PreventBackgroundSockets" sourceEnvironment:"(null)">,
+	<RBSDomainAttribute| domain:"com.apple.appnap" name:"PreventTimerThrottleTier0" sourceEnvironment:"(null)">
+	]>
+default	14:16:19.241250+0530	runningboardd	Assertion 148-395-3658 (target:[osservice<com.apple.Spotlight(501)>:395]) will be created as active
+default	14:16:19.243797+0530	runningboardd	Invalidating assertion 148-141-3639 (target:[app<application.com.google.Chrome.1192622.29095471(501)>:371]) from originator [osservice<com.apple.WindowServer(88)>:141]
+default	14:16:19.244571+0530	runningboardd	[osservice<com.apple.Spotlight(501)>:395] Ignoring jetsam update because this process is not memory-managed
+default	14:16:19.245136+0530	runningboardd	[osservice<com.apple.Spotlight(501)>:395] Ignoring suspend because this process is not lifecycle managed
+default	14:16:19.245409+0530	runningboardd	[osservice<com.apple.Spotlight(501)>:395] Ignoring GPU update because this process is not GPU managed
+default	14:16:19.245659+0530	runningboardd	[osservice<com.apple.Spotlight(501)>:395] Ignoring memory limit update because this process is not memory-managed
+default	14:16:19.245898+0530	runningboardd	[osservice<com.apple.Spotlight(501)>:395] Skipping AppNap state - not lifecycle managed
+default	14:16:19.246171+0530	runningboardd	[osservice<com.apple.SystemUIServer.agent(501)>:391] Ignoring jetsam update because this process is not memory-managed
+default	14:16:19.246330+0530	runningboardd	[osservice<com.apple.SystemUIServer.agent(501)>:391] Ignoring suspend because this process is not lifecycle managed
+default	14:16:19.246723+0530	runningboardd	[osservice<com.apple.SystemUIServer.agent(501)>:391] Ignoring GPU update because this process is not GPU managed
+default	14:16:19.246941+0530	runningboardd	[osservice<com.apple.SystemUIServer.agent(501)>:391] Ignoring memory limit update because this process is not memory-managed
+default	14:16:19.247015+0530	runningboardd	[osservice<com.apple.SystemUIServer.agent(501)>:391] Skipping AppNap state - not lifecycle managed
+default	14:16:19.246795+0530	runningboardd	Invalidating assertion 148-141-3640 (target:[app<application.com.microsoft.VSCode.29559014.29560267(501)>:381]) from originator [osservice<com.apple.WindowServer(88)>:141]
+default	14:16:19.247762+0530	runningboardd	Invalidating assertion 148-141-3641 (target:[app<application.com.apple.Preview.1152921500311896624.1152921500311896629(501)>:4069]) from originator [osservice<com.apple.WindowServer(88)>:141]
+default	14:16:19.231647+0530	distnoted	unregister token: ae0000007a pid: 392
+default	14:16:19.223274+0530	WhatsApp	_updateWindowStateForScene (FUScene|net.whatsapp.WhatsApp(382)|4C526D20-7901-44F1-9E2A-571980D73735)
+default	14:16:19.248322+0530	runningboardd	Invalidating assertion 148-395-3656 (target:[osservice<com.apple.Spotlight(501)>:395]) from originator [osservice<com.apple.Spotlight(501)>:395]
+default	14:16:19.231765+0530	distnoted	unregister token: af00000079 pid: 392
+default	14:16:19.231828+0530	distnoted	unregister token: b000000078 pid: 392
+default	14:16:19.231893+0530	distnoted	unregister token: b100000077 pid: 392
+default	14:16:19.267203+0530	runningboardd	Calculated state for app<application.com.apple.Terminal.1152921500311912225.1152921500311912230(501)>: running-active (role: UserInteractiveFocal)
+default	14:16:19.269531+0530	runningboardd	Invalidating assertion 148-141-3643 (target:[osservice<com.apple.Spotlight(501)>:395]) from originator [osservice<com.apple.WindowServer(88)>:141]
+default	14:16:19.270577+0530	runningboardd	Acquiring assertion targeting [osservice<com.apple.Spotlight(501)>:395] from originator [osservice<com.apple.WindowServer(88)>:141] with description <RBSAssertionDescriptor| "AppDrawing" ID:148-141-3659 target:395 attributes:[
+	<RBSDomainAttribute| domain:"com.apple.appnap" name:"AppDrawing" sourceEnvironment:"(null)">,
+	<RBSAcquisitionCompletionAttribute| policy:AfterApplication>
+	]>
+default	14:16:19.271137+0530	runningboardd	Assertion 148-141-3659 (target:[osservice<com.apple.Spotlight(501)>:395]) will be created as active
+default	14:16:19.269294+0530	runningboardd	[app<application.com.apple.Terminal.1152921500311912225.1152921500311912230(501)>:385] Ignoring jetsam update because this process is not memory-managed
+default	14:16:19.273173+0530	runningboardd	[app<application.com.apple.Terminal.1152921500311912225.1152921500311912230(501)>:385] Ignoring suspend because this process is not lifecycle managed
+default	14:16:19.273264+0530	runningboardd	[app<application.com.apple.Terminal.1152921500311912225.1152921500311912230(501)>:385] Ignoring GPU update because this process is not GPU managed
+default	14:16:19.275969+0530	runningboardd	[app<application.com.apple.Terminal.1152921500311912225.1152921500311912230(501)>:385] Ignoring memory limit update because this process is not memory-managed
+default	14:16:19.276149+0530	runningboardd	[osservice<com.apple.Spotlight(501)>:395] Ignoring jetsam update because this process is not memory-managed
+default	14:16:19.276494+0530	runningboardd	[osservice<com.apple.Spotlight(501)>:395] Ignoring suspend because this process is not lifecycle managed
+default	14:16:19.276644+0530	runningboardd	[osservice<com.apple.Spotlight(501)>:395] Ignoring GPU update because this process is not GPU managed
+default	14:16:19.278544+0530	runningboardd	[osservice<com.apple.Spotlight(501)>:395] Ignoring memory limit update because this process is not memory-managed
+default	14:16:19.279021+0530	runningboardd	[osservice<com.apple.Spotlight(501)>:395] Skipping AppNap state - not lifecycle managed
+default	14:16:19.280859+0530	runningboardd	Invalidating assertion 148-141-3642 (target:[osservice<com.apple.controlcenter(501)>:389]) from originator [osservice<com.apple.WindowServer(88)>:141]
+default	14:16:19.281039+0530	runningboardd	Invalidating assertion 148-141-3646 (target:[osservice<com.apple.TextInputMenuAgent(501)>:2033]) from originator [osservice<com.apple.WindowServer(88)>:141]
+default	14:16:19.281423+0530	runningboardd	Acquiring assertion targeting [osservice<com.apple.TextInputMenuAgent(501)>:2033] from originator [osservice<com.apple.WindowServer(88)>:141] with description <RBSAssertionDescriptor| "AppDrawing" ID:148-141-3660 target:2033 attributes:[
+	<RBSDomainAttribute| domain:"com.apple.appnap" name:"AppDrawing" sourceEnvironment:"(null)">,
+	<RBSAcquisitionCompletionAttribute| policy:AfterApplication>
+	]>
+default	14:16:19.281735+0530	runningboardd	Assertion 148-141-3660 (target:[osservice<com.apple.TextInputMenuAgent(501)>:2033]) will be created as active
+default	14:16:19.282907+0530	runningboardd	[osservice<com.apple.TextInputMenuAgent(501)>:2033] Ignoring jetsam update because this process is not memory-managed
+default	14:16:19.282946+0530	runningboardd	[osservice<com.apple.TextInputMenuAgent(501)>:2033] Ignoring suspend because this process is not lifecycle managed
+default	14:16:19.282980+0530	runningboardd	[osservice<com.apple.TextInputMenuAgent(501)>:2033] Ignoring GPU update because this process is not GPU managed
+default	14:16:19.283040+0530	runningboardd	[osservice<com.apple.TextInputMenuAgent(501)>:2033] Ignoring memory limit update because this process is not memory-managed
+default	14:16:19.283068+0530	runningboardd	[osservice<com.apple.TextInputMenuAgent(501)>:2033] Skipping AppNap state - not lifecycle managed
+default	14:16:19.283761+0530	runningboardd	Acquiring assertion targeting [osservice<com.apple.TextInputMenuAgent(501)>:2033] from originator [osservice<com.apple.WindowServer(88)>:141] with description <RBSAssertionDescriptor| "AppVisible" ID:148-141-3661 target:2033 attributes:[
+	<RBSDomainAttribute| domain:"com.apple.appnap" name:"AppVisible" sourceEnvironment:"(null)">,
+	<RBSAcquisitionCompletionAttribute| policy:AfterApplication>
+	]>
+default	14:16:19.283870+0530	runningboardd	Assertion 148-141-3661 (target:[osservice<com.apple.TextInputMenuAgent(501)>:2033]) will be created as active
+default	14:16:19.284795+0530	runningboardd	Acquiring assertion targeting [osservice<com.apple.controlcenter(501)>:389] from originator [osservice<com.apple.WindowServer(88)>:141] with description <RBSAssertionDescriptor| "AppVisible" ID:148-141-3662 target:389 attributes:[
+	<RBSDomainAttribute| domain:"com.apple.appnap" name:"AppVisible" sourceEnvironment:"(null)">,
+	<RBSAcquisitionCompletionAttribute| policy:AfterApplication>
+	]>
+default	14:16:19.284895+0530	runningboardd	Assertion 148-141-3662 (target:[osservice<com.apple.controlcenter(501)>:389]) will be created as active
+default	14:16:19.285811+0530	runningboardd	Acquiring assertion targeting [osservice<com.apple.Spotlight(501)>:395] from originator [osservice<com.apple.WindowServer(88)>:141] with description <RBSAssertionDescriptor| "AppVisible" ID:148-141-3663 target:395 attributes:[
+	<RBSDomainAttribute| domain:"com.apple.appnap" name:"AppVisible" sourceEnvironment:"(null)">,
+	<RBSAcquisitionCompletionAttribute| policy:AfterApplication>
+	]>
+default	14:16:19.285909+0530	runningboardd	Assertion 148-141-3663 (target:[osservice<com.apple.Spotlight(501)>:395]) will be created as active
+default	14:16:19.286875+0530	runningboardd	Acquiring assertion targeting [osservice<com.apple.SystemUIServer.agent(501)>:391] from originator [osservice<com.apple.WindowServer(88)>:141] with description <RBSAssertionDescriptor| "AppVisible" ID:148-141-3664 target:391 attributes:[
+	<RBSDomainAttribute| domain:"com.apple.appnap" name:"AppVisible" sourceEnvironment:"(null)">,
+	<RBSAcquisitionCompletionAttribute| policy:AfterApplication>
+	]>
+default	14:16:19.286976+0530	runningboardd	Assertion 148-141-3664 (target:[osservice<com.apple.SystemUIServer.agent(501)>:391]) will be created as active
+default	14:16:19.288036+0530	runningboardd	Invalidating assertion 148-141-3664 (target:[osservice<com.apple.SystemUIServer.agent(501)>:391]) from originator [osservice<com.apple.WindowServer(88)>:141]
+default	14:16:19.288593+0530	runningboardd	Acquiring assertion targeting [osservice<com.apple.SystemUIServer.agent(501)>:391] from originator [osservice<com.apple.WindowServer(88)>:141] with description <RBSAssertionDescriptor| "AppVisible" ID:148-141-3665 target:391 attributes:[
+	<RBSDomainAttribute| domain:"com.apple.appnap" name:"AppVisible" sourceEnvironment:"(null)">,
+	<RBSAcquisitionCompletionAttribute| policy:AfterApplication>
+	]>
+default	14:16:19.288723+0530	runningboardd	Assertion 148-141-3665 (target:[osservice<com.apple.SystemUIServer.agent(501)>:391]) will be created as active
+default	14:16:19.289735+0530	runningboardd	Invalidating assertion 148-141-3661 (target:[osservice<com.apple.TextInputMenuAgent(501)>:2033]) from originator [osservice<com.apple.WindowServer(88)>:141]
+default	14:16:19.290086+0530	runningboardd	Acquiring assertion targeting [osservice<com.apple.TextInputMenuAgent(501)>:2033] from originator [osservice<com.apple.WindowServer(88)>:141] with description <RBSAssertionDescriptor| "AppVisible" ID:148-141-3666 target:2033 attributes:[
+	<RBSDomainAttribute| domain:"com.apple.appnap" name:"AppVisible" sourceEnvironment:"(null)">,
+	<RBSAcquisitionCompletionAttribute| policy:AfterApplication>
+	]>
+default	14:16:19.290196+0530	runningboardd	Assertion 148-141-3666 (target:[osservice<com.apple.TextInputMenuAgent(501)>:2033]) will be created as active
+default	14:16:19.291749+0530	runningboardd	Invalidating assertion 148-141-3663 (target:[osservice<com.apple.Spotlight(501)>:395]) from originator [osservice<com.apple.WindowServer(88)>:141]
+default	14:16:19.292042+0530	runningboardd	Invalidating assertion 148-141-3662 (target:[osservice<com.apple.controlcenter(501)>:389]) from originator [osservice<com.apple.WindowServer(88)>:141]
+default	14:16:19.292671+0530	runningboardd	Acquiring assertion targeting [osservice<com.apple.controlcenter(501)>:389] from originator [osservice<com.apple.WindowServer(88)>:141] with description <RBSAssertionDescriptor| "AppVisible" ID:148-141-3667 target:389 attributes:[
+	<RBSDomainAttribute| domain:"com.apple.appnap" name:"AppVisible" sourceEnvironment:"(null)">,
+	<RBSAcquisitionCompletionAttribute| policy:AfterApplication>
+	]>
+default	14:16:19.293401+0530	runningboardd	Assertion 148-141-3667 (target:[osservice<com.apple.controlcenter(501)>:389]) will be created as active
+default	14:16:19.294970+0530	runningboardd	Acquiring assertion targeting [osservice<com.apple.Spotlight(501)>:395] from originator [osservice<com.apple.WindowServer(88)>:141] with description <RBSAssertionDescriptor| "AppVisible" ID:148-141-3668 target:395 attributes:[
+	<RBSDomainAttribute| domain:"com.apple.appnap" name:"AppVisible" sourceEnvironment:"(null)">,
+	<RBSAcquisitionCompletionAttribute| policy:AfterApplication>
+	]>
+default	14:16:19.295073+0530	runningboardd	Assertion 148-141-3668 (target:[osservice<com.apple.Spotlight(501)>:395]) will be created as active
+default	14:16:19.301211+0530	kernel	memorystatus_update(enter): pid 4968, priority 210, dirty=0x0, Active(-1MB NF), Inactive(-1MB, NF)
+default	14:16:19.301223+0530	kernel	memorystatus_update: init: limit on pid 4968 (-1MB F ) targeting priority(210) dirty?=0x0
+default	14:16:19.307552+0530	runningboardd	Removed last relative-start-date-defining assertion for process app<application.com.apple.Preview.1152921500311896624.1152921500311896629(501)>
+default	14:16:19.307691+0530	runningboardd	Removed last relative-start-date-defining assertion for process app<application.com.google.Chrome.1192622.29095471(501)>
+default	14:16:19.307882+0530	runningboardd	Removed last relative-start-date-defining assertion for process app<application.net.whatsapp.WhatsApp.29553578.29553584(501)>
+default	14:16:19.308031+0530	runningboardd	Removed last relative-start-date-defining assertion for process app<application.com.microsoft.VSCode.29559014.29560267(501)>
+default	14:16:19.308084+0530	runningboardd	Activating delayed assertion 148-382-3621 (target:[app<application.net.whatsapp.WhatsApp.29553578.29553584(501)>:382])
+default	14:16:19.310503+0530	kernel	memorystatus_update(enter): pid 4968, priority 40, dirty=0x0, Active(150MB NF), Inactive(150MB, NF)
+default	14:16:19.310513+0530	kernel	memorystatus_update: init: limit on pid 4968 (150MB NF) targeting priority(40) dirty?=0x0
+default	14:16:19.333304+0530	runningboardd	[osservice<com.apple.Spotlight(501)>:395] Ignoring jetsam update because this process is not memory-managed
+default	14:16:19.333312+0530	runningboardd	Calculated state for app<application.com.google.Chrome.1192622.29095471(501)>: running-active (role: UserInteractiveNonFocal)
+default	14:16:19.333339+0530	runningboardd	[osservice<com.apple.Spotlight(501)>:395] Ignoring suspend because this process is not lifecycle managed
+default	14:16:19.333832+0530	kernel	PMRD: setAggressiveness(0) kPMMinutesToSleep = 0
+default	14:16:19.333475+0530	runningboardd	[osservice<com.apple.Spotlight(501)>:395] Ignoring GPU update because this process is not GPU managed
+default	14:16:19.334131+0530	kernel	PMRD: aggressiveness changed: system 5->0, display 5
+default	14:16:19.334139+0530	kernel	PMRD: idle time -> 0 ms (ena 0)
+default	14:16:19.334141+0530	kernel	PMRD: idle sleep timer disabled
+default	14:16:19.334144+0530	kernel	PMRD: changePowerStateWithTagToPriv(ON_STATE, 1130008)
+default	14:16:19.334160+0530	kernel	PMRD: PowerChangeOverride (ON_STATE->ON_STATE, f, 0x2) tag 0x1130008
+default	14:16:19.334165+0530	kernel	PMRD: PowerChangeDone: ON_STATE->ON_STATE
+default	14:16:19.333869+0530	powerd	updateAppSleepStates: Setting app nap state to true for 382 because of power assertion
+default	14:16:19.333946+0530	runningboardd	Acquired process power assertion with ID 33926 for pid 382
+default	14:16:19.334057+0530	runningboardd	Acquired first power assertion
+default	14:16:19.333787+0530	runningboardd	[osservice<com.apple.Spotlight(501)>:395] Ignoring memory limit update because this process is not memory-managed
+default	14:16:19.334311+0530	runningboardd	[osservice<com.apple.Spotlight(501)>:395] Skipping AppNap state - not lifecycle managed
+default	14:16:19.334732+0530	runningboardd	Calculated state for app<application.net.whatsapp.WhatsApp.29553578.29553584(501)>: running-active (role: UserInteractiveNonFocal)
+default	14:16:19.334602+0530	runningboardd	[app<application.com.microsoft.VSCode.29559014.29560267(501)>:381] Ignoring jetsam update because this process is not memory-managed
+default	14:16:19.335993+0530	WindowServer	Received state update for 382
+default	14:16:19.336240+0530	runningboardd	[app<application.com.microsoft.VSCode.29559014.29560267(501)>:381] Ignoring suspend because this process is not lifecycle managed
+default	14:16:19.336271+0530	runningboardd	[app<application.com.microsoft.VSCode.29559014.29560267(501)>:381] Ignoring GPU update because this process is not GPU managed
+default	14:16:19.336034+0530	UIKitSystem	Received state update for 382
+default	14:16:19.336355+0530	runningboardd	Acquiring assertion targeting [app<application.net.whatsapp.WhatsApp.29553578.29553584(501)>:382] from originator [osservice<com.apple.powerd>:84] with description <RBSAssertionDescriptor| "App is holding power assertion" ID:148-84-3669 target:382 attributes:[
+	<RBSDomainAttribute| domain:"com.apple.appnap" name:"PowerAssertion" sourceEnvironment:"(null)">,
+	<RBSAcquisitionCompletionAttribute| policy:AfterApplication>
+	]>
+default	14:16:19.336687+0530	runningboardd	Calculated state for app<application.com.microsoft.VSCode.29559014.29560267(501)>: running-active (role: UserInteractiveNonFocal)
+default	14:16:19.336723+0530	runningboardd	[app<application.com.microsoft.VSCode.29559014.29560267(501)>:381] Ignoring memory limit update because this process is not memory-managed
+default	14:16:19.336850+0530	runningboardd	Assertion 148-84-3669 (target:[app<application.net.whatsapp.WhatsApp.29553578.29553584(501)>:382]) will be created as active
+default	14:16:19.337007+0530	runningboardd	[app<application.com.google.Chrome.1192622.29095471(501)>:371] Ignoring jetsam update because this process is not memory-managed
+default	14:16:19.337318+0530	runningboardd	[app<application.com.google.Chrome.1192622.29095471(501)>:371] Ignoring suspend because this process is not lifecycle managed
+default	14:16:19.337503+0530	runningboardd	[app<application.com.google.Chrome.1192622.29095471(501)>:371] Ignoring GPU update because this process is not GPU managed
+default	14:16:19.337841+0530	runningboardd	Calculated state for app<application.com.apple.Preview.1152921500311896624.1152921500311896629(501)>: running-active (role: UserInteractiveNonFocal)
+default	14:16:19.337763+0530	runningboardd	[app<application.com.google.Chrome.1192622.29095471(501)>:371] Ignoring memory limit update because this process is not memory-managed
+default	14:16:19.338469+0530	runningboardd	[app<application.com.apple.Preview.1152921500311896624.1152921500311896629(501)>:4069] Ignoring jetsam update because this process is not memory-managed
+default	14:16:19.338509+0530	runningboardd	[app<application.com.apple.Preview.1152921500311896624.1152921500311896629(501)>:4069] Ignoring suspend because this process is not lifecycle managed
+default	14:16:19.338546+0530	runningboardd	[app<application.com.apple.Preview.1152921500311896624.1152921500311896629(501)>:4069] Ignoring GPU update because this process is not GPU managed
+default	14:16:19.338639+0530	runningboardd	Calculated state for app<application.net.whatsapp.WhatsApp.29553578.29553584(501)>: running-active (role: UserInteractiveNonFocal)
+default	14:16:19.338778+0530	runningboardd	[app<application.com.apple.Preview.1152921500311896624.1152921500311896629(501)>:4069] Ignoring memory limit update because this process is not memory-managed
+default	14:16:19.338838+0530	runningboardd	[osservice<com.apple.Finder(501)>:392] Ignoring jetsam update because this process is not memory-managed
+default	14:16:19.338876+0530	runningboardd	[osservice<com.apple.Finder(501)>:392] Ignoring suspend because this process is not lifecycle managed
+default	14:16:19.338967+0530	runningboardd	[osservice<com.apple.Finder(501)>:392] Set darwin role to: UserInteractiveNonFocal
+default	14:16:19.338999+0530	runningboardd	[osservice<com.apple.Finder(501)>:392] Ignoring GPU update because this process is not GPU managed
+default	14:16:19.339112+0530	runningboardd	[osservice<com.apple.Finder(501)>:392] Ignoring memory limit update because this process is not memory-managed
+default	14:16:19.339164+0530	runningboardd	[osservice<com.apple.Finder(501)>:392] Skipping AppNap state - not lifecycle managed
+default	14:16:19.339215+0530	runningboardd	[app<application.net.whatsapp.WhatsApp.29553578.29553584(501)>:382] Set jetsam priority to 40 [0] flag[1]
+default	14:16:19.339253+0530	runningboardd	382 Set Darwin GPU to "deny"
+error	14:16:19.339287+0530	runningboardd	setGPURole:pid: failed due to nil IOGPU device ref
+default	14:16:19.339513+0530	runningboardd	[app<application.net.whatsapp.WhatsApp.29553578.29553584(501)>:382] prevented from droping Memory Limits from 0 to -1
+default	14:16:19.339567+0530	runningboardd	[app<application.net.whatsapp.WhatsApp.29553578.29553584(501)>:382] prevented from droping Memory Limits from 0 to -1
+default	14:16:19.340627+0530	PerfPowerServices	Received state update for 382
+default	14:16:19.340900+0530	nsurlsessiond	Received state update for 382
+default	14:16:19.341095+0530	nsurlsessiond	Application <private> no longer foreground
+error	14:16:19.344471+0530	cfprefsd	Couldn't open parent path due to [2: No such file or directory]
+error	14:16:19.344593+0530	cfprefsd	Couldn't open parent path due to [2: No such file or directory]
+error	14:16:19.345307+0530	cfprefsd	Couldn't open parent path due to [2: No such file or directory]
+default	14:16:19.352035+0530	dasd	Trigger: <private> is now [com.apple.Terminal]
+default	14:16:19.354190+0530	Spotlight	Parsec feedback allowed
+error	14:16:19.355253+0530	ContextStoreAgent	Simulating crash. Reason: <private>
+error	14:16:19.355334+0530	ContextStoreAgent	Simulating crash. Reason: <private>
+default	14:16:19.361267+0530	dasd	Trigger: <private> is now [com.apple.Terminal]
+default	14:16:19.362736+0530	dasd	Trigger: <private> is now [<private>]
+error	14:16:19.392488+0530	cfprefsd	Couldn't open parent path due to [2: No such file or directory]
+error	14:16:19.392970+0530	cfprefsd	Couldn't open parent path due to [2: No such file or directory]
+default	14:16:19.442029+0530	WindowServer	Received state update for 382
+default	14:16:19.442112+0530	UIKitSystem	Received state update for 382
+default	14:16:19.443777+0530	PerfPowerServices	Received state update for 382
+default	14:16:19.444031+0530	nsurlsessiond	Received state update for 382
+default	14:16:19.536360+0530	WindowServer	[HID] [MT] dispatchEvent Dispatching event with 2 children, _eventMask=0x42 _childEventMask=0x42 Cancel=0 Touching=0 inRange=1
+default	14:16:19.674949+0530	WindowServer	[HID] [MT] dispatchEvent Dispatching event with 2 children, _eventMask=0x63 _childEventMask=0x62 Cancel=0 Touching=1 inRange=1
+default	14:16:19.717855+0530	heard	-[AXHeardController shutdownIfPossible]:337 BT not yet ready, delaying shutdown check
+default	14:16:19.887059+0530	WindowServer	[HID] [MT] dispatchEvent Dispatching event with 2 children, _eventMask=0x42 _childEventMask=0x42 Cancel=0 Touching=0 inRange=1
+default	14:16:20.017745+0530	WindowServer	[HID] [MT] dispatchEvent Dispatching event with 2 children, _eventMask=0x63 _childEventMask=0x62 Cancel=0 Touching=1 inRange=1
+default	14:16:20.132288+0530	WhatsApp	<<<< FigVideoQueue >>>> FigVideoQueueGMStats: (0x7f8e0a8360d0) 0 frames enqueued in the last 6 seconds; 0 were suspended. sbuf queue contains 0 frames (nan sec), max PTS: nan; LWM: 1.000 HWM: 2.000. Timebase time 2949.278, rate 1.00. (pid 382)
+error	14:16:20.142539+0530	cfprefsd	Couldn't open parent path due to [2: No such file or directory]
+default	14:16:20.235958+0530	WhatsApp	@ isAttemptingTermination (state: Running)
+default	14:16:20.546226+0530	kernel	task_info:5440 382[WhatsApp] task_info(flavor=22) possibly invalid task_info_count=90 > TASK_VM_INFO_COUNT=89 platform 6 sdk 26.5.0 - please use TASK_VM_INFO_COUNT.
+default	14:16:20.719171+0530	heard	-[AXHeardController shutdownIfPossible]:337 BT not yet ready, delaying shutdown check
+default	14:16:20.807358+0530	audioclocksyncd	==========================================
+default	14:16:20.807452+0530	audioclocksyncd	PTP Clock Statistics for 0xf018984959270008
+default	14:16:20.807487+0530	audioclocksyncd	    Grandmaster Identity: 0xf018984959270008
+default	14:16:20.807521+0530	audioclocksyncd	    Clock lock state: Locked
+default	14:16:20.807569+0530	audioclocksyncd	    Mach Rate Ratio: 1/1 (1.000000000000)
+default	14:16:20.807598+0530	audioclocksyncd	    Mach Anchors: 2949927283866, 2949927283866
+default	14:16:20.807622+0530	audioclocksyncd	    Mach Sync Identity: 0xf018984959270008.0
+default	14:16:20.807698+0530	audioclocksyncd	    TimeSync Rate Ratio: 2199023255552/2199023255552 (1.000000000000)
+default	14:16:20.807759+0530	audioclocksyncd	    TimeSync Anchors: 2949927283866, 2949927283866
+default	14:16:20.808024+0530	audioclocksyncd	    TimeSync Sync Identity: 0xf018984959270008.0
+default	14:16:20.808779+0530	audioclocksyncd	Clock Statistics for 0xf018984959270001
+default	14:16:20.808820+0530	audioclocksyncd	    Clock lock state: Locked
+default	14:16:20.808856+0530	audioclocksyncd	    Mach Rate Ratio: 1/1 (1.000000000000)
+default	14:16:20.808877+0530	audioclocksyncd	    Mach Anchors: 0, 0
+default	14:16:20.808903+0530	audioclocksyncd	    TimeSync Rate Ratio: 1/1 (1.000000000000)
+default	14:16:20.808924+0530	audioclocksyncd	    TimeSync Anchors: 0, 0
+default	14:16:20.818603+0530	launchservicesd	SETFRONT: pid=2890 asn=0x-0x39039 foreground=1 oldFrontPid=385 oldFrontASN=0x-0x65552
+default	14:16:20.819305+0530	runningboardd	Acquiring assertion targeting [app<application.com.apple.Console.1152921500311911009.1152921500311911014(501)>:2890] from originator [osservice<com.apple.coreservices.launchservicesd>:112] with description <RBSAssertionDescriptor| "frontmost:2890" ID:148-112-3670 target:2890 attributes:[
+	<RBSDomainAttribute| domain:"com.apple.launchservicesd" name:"RoleUserInteractiveFocal" sourceEnvironment:"(null)">
+	]>
+default	14:16:20.819506+0530	runningboardd	Assertion 148-112-3670 (target:[app<application.com.apple.Console.1152921500311911009.1152921500311911014(501)>:2890]) will be created as active
+default	14:16:20.822300+0530	runningboardd	Acquiring assertion targeting [app<application.com.apple.Console.1152921500311911009.1152921500311911014(501)>:2890] from originator [osservice<com.apple.WindowServer(88)>:141] with description <RBSAssertionDescriptor| "FUSBFrontmostProcess" ID:148-141-3671 target:2890 attributes:[
+	<RBSDomainAttribute| domain:"com.apple.fuseboard" name:"Frontmost" sourceEnvironment:"(null)">,
+	<RBSAcquisitionCompletionAttribute| policy:AfterApplication>
+	]>
+default	14:16:20.824925+0530	runningboardd	Assertion 148-141-3671 (target:[app<application.com.apple.Console.1152921500311911009.1152921500311911014(501)>:2890]) will be created as active
+default	14:16:20.825205+0530	runningboardd	Calculated state for app<application.com.apple.Console.1152921500311911009.1152921500311911014(501)>: running-active (role: UserInteractiveFocal)
+default	14:16:20.826915+0530	runningboardd	Invalidating assertion 148-112-3653 (target:[app<application.com.apple.Terminal.1152921500311912225.1152921500311912230(501)>:385]) from originator [osservice<com.apple.coreservices.launchservicesd>:112]
+default	14:16:20.827687+0530	runningboardd	Acquiring assertion targeting [app<application.com.apple.Console.1152921500311911009.1152921500311911014(501)>:2890] from originator [app<application.com.apple.Console.1152921500311911009.1152921500311911014(501)>:2890] with description <RBSAssertionDescriptor| "AppNap adapter assertion" ID:148-2890-3672 target:2890 attributes:[
+	<RBSAcquisitionCompletionAttribute| policy:AfterApplication>,
+	<RBSDomainAttribute| domain:"com.apple.appnap" name:"Enable" sourceEnvironment:"(null)">,
+	<RBSDomainAttribute| domain:"com.apple.appnap" name:"Inactive" sourceEnvironment:"(null)">,
+	<RBSDomainAttribute| domain:"com.apple.appnap" name:"PreventDiskThrottle" sourceEnvironment:"(null)">,
+	<RBSDomainAttribute| domain:"com.apple.appnap" name:"PreventSuppressedCPU" sourceEnvironment:"(null)">,
+	<RBSDomainAttribute| domain:"com.apple.appnap" name:"PreventLowPriorirtyCPU" sourceEnvironment:"(null)">,
+	<RBSDomainAttribute| domain:"com.apple.appnap" name:"PreventBackgroundSockets" sourceEnvironment:"(null)">,
+	<RBSDomainAttribute| domain:"com.apple.appnap" name:"PreventTi<…>
+default	14:16:20.827642+0530	runningboardd	[app<application.com.apple.Console.1152921500311911009.1152921500311911014(501)>:2890] Ignoring jetsam update because this process is not memory-managed
+default	14:16:20.828063+0530	runningboardd	Assertion 148-2890-3672 (target:[app<application.com.apple.Console.1152921500311911009.1152921500311911014(501)>:2890]) will be created as active
+default	14:16:20.828105+0530	runningboardd	[app<application.com.apple.Console.1152921500311911009.1152921500311911014(501)>:2890] Ignoring suspend because this process is not lifecycle managed
+default	14:16:20.828387+0530	runningboardd	[app<application.com.apple.Console.1152921500311911009.1152921500311911014(501)>:2890] Set darwin role to: UserInteractiveFocal
+default	14:16:20.829355+0530	runningboardd	[app<application.com.apple.Console.1152921500311911009.1152921500311911014(501)>:2890] Ignoring GPU update because this process is not GPU managed
+default	14:16:20.830399+0530	runningboardd	[app<application.com.apple.Console.1152921500311911009.1152921500311911014(501)>:2890] Ignoring memory limit update because this process is not memory-managed
+default	14:16:20.830501+0530	runningboardd	[app<application.com.apple.Console.1152921500311911009.1152921500311911014(501)>:2890] Ignoring jetsam update because this process is not memory-managed
+default	14:16:20.830594+0530	runningboardd	[app<application.com.apple.Console.1152921500311911009.1152921500311911014(501)>:2890] Ignoring suspend because this process is not lifecycle managed
+default	14:16:20.830667+0530	runningboardd	[app<application.com.apple.Console.1152921500311911009.1152921500311911014(501)>:2890] Ignoring GPU update because this process is not GPU managed
+default	14:16:20.830841+0530	runningboardd	[app<application.com.apple.Console.1152921500311911009.1152921500311911014(501)>:2890] Ignoring memory limit update because this process is not memory-managed
+default	14:16:20.830897+0530	runningboardd	[app<application.com.apple.Console.1152921500311911009.1152921500311911014(501)>:2890] Ignoring jetsam update because this process is not memory-managed
+default	14:16:20.830977+0530	runningboardd	[app<application.com.apple.Console.1152921500311911009.1152921500311911014(501)>:2890] Ignoring suspend because this process is not lifecycle managed
+default	14:16:20.831074+0530	runningboardd	[app<application.com.apple.Console.1152921500311911009.1152921500311911014(501)>:2890] Ignoring GPU update because this process is not GPU managed
+default	14:16:20.831159+0530	runningboardd	[app<application.com.apple.Console.1152921500311911009.1152921500311911014(501)>:2890] Ignoring memory limit update because this process is not memory-managed
+default	14:16:20.830565+0530	runningboardd	Calculated state for app<application.com.apple.Console.1152921500311911009.1152921500311911014(501)>: running-active (role: UserInteractiveFocal)
+default	14:16:20.831224+0530	runningboardd	[app<application.com.apple.Console.1152921500311911009.1152921500311911014(501)>:2890] Set AppNap state: <RBMutableProcessAppNapState|0x7fd9601808c0 enabled:Y active:N socket:N disk:N priority:N cpu:N timer:Tier0>
+default	14:16:20.821165+0530	WindowServer	Process now frontmost: <private>
+default	14:16:20.832802+0530	WindowServer	[HID] [MT] dispatchEvent Dispatching event with 2 children, _eventMask=0x42 _childEventMask=0x42 Cancel=0 Touching=0 inRange=1
+default	14:16:20.832240+0530	runningboardd	Calculated state for app<application.com.apple.Console.1152921500311911009.1152921500311911014(501)>: running-active (role: UserInteractiveFocal)
+default	14:16:20.833364+0530	runningboardd	Acquiring assertion targeting [app<application.com.apple.Console.1152921500311911009.1152921500311911014(501)>:2890] from originator [osservice<com.apple.coreservices.launchservicesd>:112] with description <RBSAssertionDescriptor| "notification:2890" ID:148-112-3673 target:2890 attributes:[
+	<RBSDomainAttribute| domain:"com.apple.launchservicesd" name:"LSNotification" sourceEnvironment:"(null)">
+	]>
+default	14:16:20.835689+0530	runningboardd	Assertion 148-112-3673 (target:[app<application.com.apple.Console.1152921500311911009.1152921500311911014(501)>:2890]) will be created as active
+default	14:16:20.836100+0530	runningboardd	Invalidating assertion 148-2890-960 (target:[app<application.com.apple.Console.1152921500311911009.1152921500311911014(501)>:2890]) from originator [app<application.com.apple.Console.1152921500311911009.1152921500311911014(501)>:2890]
+default	14:16:20.822083+0530	bluetoothd	SystemSettings Foreground App now changed : <private>
+default	14:16:20.836484+0530	runningboardd	Invalidating assertion 148-141-3654 (target:[app<application.com.apple.Terminal.1152921500311912225.1152921500311912230(501)>:385]) from originator [osservice<com.apple.WindowServer(88)>:141]
+default	14:16:20.822129+0530	bluetoothd	Foreground App is now <private>
+default	14:16:20.822244+0530	bluetoothd	notify Foreground app changed :<private>
+default	14:16:20.841912+0530	runningboardd	[app<application.com.apple.Console.1152921500311911009.1152921500311911014(501)>:2890] Ignoring jetsam update because this process is not memory-managed
+default	14:16:20.842361+0530	runningboardd	[app<application.com.apple.Console.1152921500311911009.1152921500311911014(501)>:2890] Ignoring suspend because this process is not lifecycle managed
+default	14:16:20.842753+0530	runningboardd	[app<application.com.apple.Console.1152921500311911009.1152921500311911014(501)>:2890] Ignoring GPU update because this process is not GPU managed
+default	14:16:20.841749+0530	runningboardd	Calculated state for app<application.com.apple.Console.1152921500311911009.1152921500311911014(501)>: running-active (role: UserInteractiveFocal)
+default	14:16:20.843679+0530	runningboardd	[app<application.com.apple.Console.1152921500311911009.1152921500311911014(501)>:2890] Ignoring memory limit update because this process is not memory-managed
+default	14:16:20.853298+0530	runningboardd	Acquiring assertion targeting [osservice<com.apple.WindowManager.agent(501)>:370] from originator [osservice<com.apple.WindowServer(88)>:141] with description <RBSAssertionDescriptor| "AppDrawing" ID:148-141-3674 target:370 attributes:[
+	<RBSDomainAttribute| domain:"com.apple.appnap" name:"AppDrawing" sourceEnvironment:"(null)">,
+	<RBSAcquisitionCompletionAttribute| policy:AfterApplication>
+	]>
+default	14:16:20.853426+0530	runningboardd	Assertion 148-141-3674 (target:[osservice<com.apple.WindowManager.agent(501)>:370]) will be created as active
+default	14:16:20.854500+0530	runningboardd	[osservice<com.apple.WindowManager.agent(501)>:370] Ignoring jetsam update because this process is not memory-managed
+default	14:16:20.854545+0530	runningboardd	[osservice<com.apple.WindowManager.agent(501)>:370] Ignoring suspend because this process is not lifecycle managed
+default	14:16:20.854615+0530	runningboardd	[osservice<com.apple.WindowManager.agent(501)>:370] Ignoring GPU update because this process is not GPU managed
+default	14:16:20.854983+0530	runningboardd	[osservice<com.apple.WindowManager.agent(501)>:370] Ignoring memory limit update because this process is not memory-managed
+default	14:16:20.855025+0530	runningboardd	[osservice<com.apple.WindowManager.agent(501)>:370] Skipping AppNap state - not lifecycle managed
+default	14:16:20.880400+0530	dasd	Trigger: <private> is now [<private>]
+default	14:16:20.883120+0530	dasd	Trigger: <private> is now [<private>]
+default	14:16:20.893969+0530	runningboardd	Acquiring assertion targeting [app<application.com.apple.Console.1152921500311911009.1152921500311911014(501)>:2890] from originator [osservice<com.apple.WindowServer(88)>:141] with description <RBSAssertionDescriptor| "AppDrawing" ID:148-141-3675 target:2890 attributes:[
+	<RBSDomainAttribute| domain:"com.apple.appnap" name:"AppDrawing" sourceEnvironment:"(null)">,
+	<RBSAcquisitionCompletionAttribute| policy:AfterApplication>
+	]>
+default	14:16:20.894340+0530	runningboardd	Assertion 148-141-3675 (target:[app<application.com.apple.Console.1152921500311911009.1152921500311911014(501)>:2890]) will be created as active
+default	14:16:20.895116+0530	runningboardd	[app<application.com.apple.Console.1152921500311911009.1152921500311911014(501)>:2890] Ignoring jetsam update because this process is not memory-managed
+default	14:16:20.895024+0530	runningboardd	Calculated state for app<application.com.apple.Console.1152921500311911009.1152921500311911014(501)>: running-active (role: UserInteractiveFocal)
+default	14:16:20.895227+0530	runningboardd	[app<application.com.apple.Console.1152921500311911009.1152921500311911014(501)>:2890] Ignoring suspend because this process is not lifecycle managed
+default	14:16:20.895333+0530	runningboardd	[app<application.com.apple.Console.1152921500311911009.1152921500311911014(501)>:2890] Ignoring GPU update because this process is not GPU managed
+default	14:16:20.895651+0530	runningboardd	[app<application.com.apple.Console.1152921500311911009.1152921500311911014(501)>:2890] Ignoring memory limit update because this process is not memory-managed
+default	14:16:20.902299+0530	runningboardd	Acquiring assertion targeting [app<application.com.apple.Console.1152921500311911009.1152921500311911014(501)>:2890] from originator [osservice<com.apple.WindowServer(88)>:141] with description <RBSAssertionDescriptor| "AppVisible" ID:148-141-3676 target:2890 attributes:[
+	<RBSDomainAttribute| domain:"com.apple.appnap" name:"AppVisible" sourceEnvironment:"(null)">,
+	<RBSAcquisitionCompletionAttribute| policy:AfterApplication>
+	]>
+default	14:16:20.902571+0530	runningboardd	Assertion 148-141-3676 (target:[app<application.com.apple.Console.1152921500311911009.1152921500311911014(501)>:2890]) will be created as active
+default	14:16:20.904292+0530	runningboardd	[app<application.com.apple.Console.1152921500311911009.1152921500311911014(501)>:2890] Ignoring jetsam update because this process is not memory-managed
+default	14:16:20.904416+0530	runningboardd	[app<application.com.apple.Console.1152921500311911009.1152921500311911014(501)>:2890] Ignoring suspend because this process is not lifecycle managed
+default	14:16:20.904488+0530	runningboardd	[app<application.com.apple.Console.1152921500311911009.1152921500311911014(501)>:2890] Ignoring GPU update because this process is not GPU managed
+default	14:16:20.904612+0530	runningboardd	[app<application.com.apple.Console.1152921500311911009.1152921500311911014(501)>:2890] Ignoring memory limit update because this process is not memory-managed
+default	14:16:20.904223+0530	runningboardd	Calculated state for app<application.com.apple.Console.1152921500311911009.1152921500311911014(501)>: running-active (role: UserInteractiveFocal)
+error	14:16:20.907517+0530	ContextStoreAgent	Simulating crash. Reason: <private>
+error	14:16:20.907922+0530	ContextStoreAgent	Simulating crash. Reason: <private>
+default	14:16:20.911895+0530	WindowServer	<private> updated window 156 from "none" to "visible".
+default	14:16:20.911925+0530	WindowServer	<private> overall window state is now "visible"
+default	14:16:20.912404+0530	runningboardd	Acquiring assertion targeting [app<application.com.apple.Console.1152921500311911009.1152921500311911014(501)>:2890] from originator [osservice<com.apple.WindowServer(88)>:141] with description <RBSAssertionDescriptor| "FUSBProcessWindowState: visible" ID:148-141-3677 target:2890 attributes:[
+	<RBSDomainAttribute| domain:"com.apple.fuseboard" name:"Visible" sourceEnvironment:"(null)">,
+	<RBSAcquisitionCompletionAttribute| policy:AfterApplication>
+	]>
+default	14:16:20.912553+0530	runningboardd	Assertion 148-141-3677 (target:[app<application.com.apple.Console.1152921500311911009.1152921500311911014(501)>:2890]) will be created as active
+default	14:16:20.913136+0530	runningboardd	[app<application.com.apple.Console.1152921500311911009.1152921500311911014(501)>:2890] Ignoring jetsam update because this process is not memory-managed
+default	14:16:20.913163+0530	runningboardd	Calculated state for app<application.com.apple.Console.1152921500311911009.1152921500311911014(501)>: running-active (role: UserInteractiveFocal)
+default	14:16:20.913234+0530	runningboardd	[app<application.com.apple.Console.1152921500311911009.1152921500311911014(501)>:2890] Ignoring suspend because this process is not lifecycle managed
+default	14:16:20.913348+0530	runningboardd	[app<application.com.apple.Console.1152921500311911009.1152921500311911014(501)>:2890] Ignoring GPU update because this process is not GPU managed
+default	14:16:20.913551+0530	runningboardd	[app<application.com.apple.Console.1152921500311911009.1152921500311911014(501)>:2890] Ignoring memory limit update because this process is not memory-managed
+default	14:16:20.917049+0530	dasd	Trigger: <private> is now [<private>]
+default	14:16:20.947102+0530	runningboardd	[app<application.com.apple.Console.1152921500311911009.1152921500311911014(501)>:2890] Ignoring jetsam update because this process is not memory-managed
+default	14:16:20.947108+0530	runningboardd	Calculated state for app<application.com.apple.Terminal.1152921500311912225.1152921500311912230(501)>: running-active (role: UserInteractiveNonFocal)
+default	14:16:20.947153+0530	runningboardd	[app<application.com.apple.Console.1152921500311911009.1152921500311911014(501)>:2890] Ignoring suspend because this process is not lifecycle managed
+default	14:16:20.947196+0530	runningboardd	[app<application.com.apple.Console.1152921500311911009.1152921500311911014(501)>:2890] Ignoring GPU update because this process is not GPU managed
+default	14:16:20.947729+0530	runningboardd	Calculated state for app<application.com.apple.Console.1152921500311911009.1152921500311911014(501)>: running-active (role: UserInteractiveFocal)
+default	14:16:20.947272+0530	runningboardd	[app<application.com.apple.Console.1152921500311911009.1152921500311911014(501)>:2890] Ignoring memory limit update because this process is not memory-managed
+default	14:16:20.947892+0530	runningboardd	[app<application.com.apple.Terminal.1152921500311912225.1152921500311912230(501)>:385] Ignoring jetsam update because this process is not memory-managed
+default	14:16:20.947963+0530	runningboardd	[app<application.com.apple.Terminal.1152921500311912225.1152921500311912230(501)>:385] Ignoring suspend because this process is not lifecycle managed
+default	14:16:20.948034+0530	runningboardd	[app<application.com.apple.Terminal.1152921500311912225.1152921500311912230(501)>:385] Set darwin role to: UserInteractiveNonFocal
+default	14:16:20.948088+0530	runningboardd	[app<application.com.apple.Terminal.1152921500311912225.1152921500311912230(501)>:385] Ignoring GPU update because this process is not GPU managed
+default	14:16:20.948376+0530	runningboardd	[app<application.com.apple.Terminal.1152921500311912225.1152921500311912230(501)>:385] Ignoring memory limit update because this process is not memory-managed
+default	14:16:21.003045+0530	kernel	Starting poll type 4
+default	14:16:21.003056+0530	kernel	Restarting poll type 4
+default	14:16:21.054428+0530	kernel	SmartBattery: finished polling type 4
+default	14:16:21.055433+0530	powerd	stored ts 1783922406, current ts 1783932381
+default	14:16:21.055757+0530	powerd	Battery time remaining posted(0x200000000480086) Time:134 Source:Batt
+error	14:16:21.061414+0530	PerfPowerServices	unknown wRa format: (null)
+default	14:16:21.067998+0530	PerfPowerServices	In logBatteryConfigtoCA. Sent to CA
+error	14:16:21.068211+0530	PerfPowerServices	No metadata for metric: PeakPerformanceCapacity
+error	14:16:21.068281+0530	PerfPowerServices	No metadata for metric: Port1Current
+error	14:16:21.068320+0530	PerfPowerServices	No metadata for metric: TimeChargingThermallyLimited
+error	14:16:21.068351+0530	PerfPowerServices	No metadata for metric: ChargingVoltage
+error	14:16:21.068378+0530	PerfPowerServices	No metadata for metric: ChargerAlert
+error	14:16:21.068403+0530	PerfPowerServices	No metadata for metric: SimRate
+error	14:16:21.068434+0530	PerfPowerServices	No metadata for metric: DODatEOC
+error	14:16:21.068459+0530	PerfPowerServices	No metadata for metric: SystemPower
+error	14:16:21.068485+0530	PerfPowerServices	No metadata for metric: ChargerRegisterStatus
+error	14:16:21.068512+0530	PerfPowerServices	No metadata for metric: ChargeStatus
+error	14:16:21.068538+0530	PerfPowerServices	No metadata for metric: AppleRawMaxCapacity
+error	14:16:21.068563+0530	PerfPowerServices	No metadata for metric: BatteryHealthMetric
+error	14:16:21.068591+0530	PerfPowerServices	No metadata for metric: RaUpdateDisqualified
+error	14:16:21.068617+0530	PerfPowerServices	No metadata for metric: CurrentSenseMonitorStatus
+error	14:16:21.068643+0530	PerfPowerServices	No metadata for metric: ChemID
+error	14:16:21.068670+0530	PerfPowerServices	No metadata for metric: <private>
+error	14:16:21.068696+0530	PerfPowerServices	No metadata for metric: PassedCharge
+error	14:16:21.068722+0530	PerfPowerServices	No metadata for metric: Port1Power
+error	14:16:21.069099+0530	PerfPowerServices	No metadata for metric: <private>
+error	14:16:21.069134+0530	PerfPowerServices	No metadata for metric: DesignCapacity
+error	14:16:21.069262+0530	PerfPowerServices	No metadata for metric: InductiveFWMode
+error	14:16:21.069283+0530	PerfPowerServices	No metadata for metric: AverageAmperage
+error	14:16:21.069298+0530	PerfPowerServices	No metadata for metric: ChargingCurrent
+error	14:16:21.069329+0530	PerfPowerServices	No metadata for metric: QmaxDisqualificationReason
+error	14:16:21.069355+0530	PerfPowerServices	No metadata for metric: SOC1Voltage
+error	14:16:21.069380+0530	PerfPowerServices	No metadata for metric: ITMiscStatus
+error	14:16:21.069401+0530	PerfPowerServices	No metadata for metric: AdapterVoltage
+error	14:16:21.069458+0530	PerfPowerServices	No metadata for metric: <private>
+error	14:16:21.069483+0530	PerfPowerServices	No metadata for metric: Port1FilteredPower
+error	14:16:21.069509+0530	PerfPowerServices	No metadata for metric: ChemicalWeightedRa
+error	14:16:21.069550+0530	PerfPowerServices	No metadata for metric: NominalChargeCapacity
+error	14:16:21.069577+0530	PerfPowerServices	No metadata for metric: AppleRawBatteryVoltage
+error	14:16:21.069658+0530	PerfPowerServices	No metadata for metric: KioskModeMode
+error	14:16:21.069714+0530	PerfPowerServices	No metadata for metric: TLCDuration
+error	14:16:21.069794+0530	PerfPowerServices	No metadata for metric: FilteredCurrent
+error	14:16:21.069875+0530	PerfPowerServices	No metadata for metric: ShallowDischargeScore
+error	14:16:21.069938+0530	PerfPowerServices	No metadata for metric: CycleCount
+error	14:16:21.069968+0530	PerfPowerServices	No metadata for metric: MaxCapacity
+error	14:16:21.070038+0530	PerfPowerServices	No metadata for metric: InstantAmperage
+error	14:16:21.070095+0530	PerfPowerServices	No metadata for metric: PresentDODCell2
+error	14:16:21.070125+0530	PerfPowerServices	No metadata for metric: PresentDOD
+error	14:16:21.070183+0530	PerfPowerServices	No metadata for metric: LPEMMode
+error	14:16:21.070256+0530	PerfPowerServices	No metadata for metric: BatteryCellDisconnectCount
+error	14:16:21.070288+0530	PerfPowerServices	No metadata for metric: AppleRawCurrentCapacity
+error	14:16:21.070362+0530	PerfPowerServices	No metadata for metric: SWRawFCC
+error	14:16:21.070394+0530	PerfPowerServices	No metadata for metric: OCV
+error	14:16:21.070461+0530	PerfPowerServices	No metadata for metric: FullAvailableCapacity
+error	14:16:21.070518+0530	PerfPowerServices	No metadata for metric: CurrentCapacity
+error	14:16:21.070550+0530	PerfPowerServices	No metadata for metric: <private>
+error	14:16:21.070605+0530	PerfPowerServices	No metadata for metric: ShallowDischargeFlag
+error	14:16:21.070636+0530	PerfPowerServices	No metadata for metric: RawLevel
+error	14:16:21.070693+0530	PerfPowerServices	No metadata for metric: Flags
+error	14:16:21.070724+0530	PerfPowerServices	No metadata for metric: KioskModeHighSocSeconds
+error	14:16:21.070782+0530	PerfPowerServices	No metadata for metric: QmaxUpdateDisqualified
+error	14:16:21.070811+0530	PerfPowerServices	No metadata for metric: AtCriticalLevel
+error	14:16:21.070873+0530	PerfPowerServices	No metadata for metric: AdapterPower
+error	14:16:21.070904+0530	PerfPowerServices	No metadata for metric: ChargerStatus
+error	14:16:21.070971+0530	PerfPowerServices	No metadata for metric: <private>
+error	14:16:21.071031+0530	PerfPowerServices	No metadata for metric: FullyCharged
+error	14:16:21.071062+0530	PerfPowerServices	No metadata for metric: VacVoltageLimit
+error	14:16:21.071141+0530	PerfPowerServices	No metadata for metric: Temperature
+error	14:16:21.071177+0530	PerfPowerServices	No metadata for metric: SOCFThreshold
+error	14:16:21.071206+0530	PerfPowerServices	No metadata for metric: TimeSinceLastOCV
+error	14:16:21.071233+0530	PerfPowerServices	No metadata for metric: PMUConfiguration
+error	14:16:21.071288+0530	PerfPowerServices	No metadata for metric: <private>
+error	14:16:21.071315+0530	PerfPowerServices	No metadata for metric: ShallowDischargeLevels
+error	14:16:21.071338+0530	PerfPowerServices	No metadata for metric: SOCAlarm
+error	14:16:21.071362+0530	PerfPowerServices	No metadata for metric: Port1Voltage
+error	14:16:21.071384+0530	PerfPowerServices	No metadata for metric: <private>
+error	14:16:21.071465+0530	PerfPowerServices	No metadata for metric: PresentDODCell1
+error	14:16:21.071495+0530	PerfPowerServices	No metadata for metric: PresentMaxRa0-8
+error	14:16:21.071523+0530	PerfPowerServices	No metadata for metric: <private>
+error	14:16:21.071549+0530	PerfPowerServices	No metadata for metric: PMUConfigured
+error	14:16:21.071619+0530	PerfPowerServices	No metadata for metric: RSS
+error	14:16:21.071686+0530	PerfPowerServices	No metadata for metric: OCVCount
+error	14:16:21.071717+0530	PerfPowerServices	No metadata for metric: ResScale
+error	14:16:21.071790+0530	PerfPowerServices	No metadata for metric: VirtualTemperature
+error	14:16:21.071861+0530	PerfPowerServices	No metadata for metric: GaugeResetCounter
+error	14:16:21.071911+0530	PerfPowerServices	No metadata for metric: DynamicEntryStatus
+error	14:16:21.071979+0530	PerfPowerServices	No metadata for metric: Qstart
+error	14:16:21.072043+0530	PerfPowerServices	No metadata for metric: SWRemCap
+error	14:16:21.072082+0530	PerfPowerServices	No metadata for metric: <private>
+error	14:16:21.072144+0530	PerfPowerServices	No metadata for metric: SWRawSOC
+error	14:16:21.072194+0530	PerfPowerServices	No metadata for metric: AdapterInfo
+error	14:16:21.072259+0530	PerfPowerServices	No metadata for metric: LifetimeMaxRa0-8Updated
+default	14:16:21.073066+0530	PerfPowerServices	Coalitions: Received SBC notification!
+default	14:16:21.085072+0530	PerfPowerServices	ProcessMonitor: Received SBC notification!
+default	14:16:21.089431+0530	PerfPowerServices	successfully retrieved network usage data
+default	14:16:21.092494+0530	symptomsd	SymptomAnalytics ServiceImpl: FAE perform query for PerfPowerServic (pid 127) on LiveUsage predicate hasProcess.procName != nil sort (null) actions {
+    "<null>" = "<null>";
+    refreshUsage = refreshUsage;
+    "hasProcess.firstTimeStamp" = copyRelationship;
+    "hasProcess.bundleName" = copyRelationship;
+    sweepUsage = sweepUsage;
+    "hasProcess.procName" = copyRelationship;
+} properties (null)
+default	14:16:21.094846+0530	powerd	Check assertion activity update from clients 0
+error	14:16:21.102073+0530	powerd	checkForAsyncAssertionLogging: No processes with xpc connection
