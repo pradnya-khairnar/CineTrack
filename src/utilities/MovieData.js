@@ -8,9 +8,9 @@ export const movieData = [
     id: 1,
     title: 'Inception',
     year: 2010,
-    genre: 'Science Fiction',
+    genre: 'Sci-Fi',
     poster: movieOne,
-    status: 'To Watch',
+    watched: false,
     watchlisted: false
   },
   {
@@ -19,25 +19,34 @@ export const movieData = [
     year: 1999,
     genre: 'Action',
     poster: movieTwo,
-    status: 'Watched',
+    watched: true,
     watchlisted: true
   },
   {
     id: 3,
     title: 'Interstellar',
     year: 2014,
-    genre: 'Science Fiction',
+    genre: 'Drama',
     poster: movieThree,
-    status: 'To Watch',
+    watched: false,
     watchlisted: true
   },
   {
     id: 4,
     title: 'The Dark Knight',
     year: 2008,
-    genre: 'Action',
+    genre: 'Thriller',
     poster: movieFour,
-    status: 'To Watch',
+    watched: false,
+    watchlisted: false
+  },
+  {
+    id: 5,
+    title: 'Dummy',
+    year: 2018,
+    genre: 'Comedy',
+    poster: movieFour,
+    watched: false,
     watchlisted: false
   }
 ];  

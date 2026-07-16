@@ -30,6 +30,9 @@
 .btn-watch{
   @apply bg-green-100 text-green-800;
 }
+.btn-to-watch:hover{
+  @apply bg-amber-200;
+}
 
 .btn-to-watch{
   @apply bg-amber-100 text-amber-900;

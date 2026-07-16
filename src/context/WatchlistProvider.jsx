@@ -4,19 +4,14 @@ import {movieData} from '../utilities/MovieData';
 
 const initialState = {
   Movies: movieData,
+  genreFilter:'All'
 };
 const watchlistReducer = (state, action) => {
   switch(action.type) {
-    case 'ADD_TO_WATCHLIST':
-       console.log(state, action.payload)
+    case 'MARK_WATCHED':
       return {
         ...state,
-        Movies: [...state.Movies, action.payload]
-      };
-    case 'REMOVE_FROM_WATCHLIST':
-      return {
-        ...state,
-        Movies: state.Movies.filter(movie => movie.id !== action.payload.id)
+        Movies: state.Movies.map(movie => movie.id == action.payload.id ? {...movie, watched:true} : movie)
       };
     case 'CLEAR_WATCHLIST':
       return {
@@ -29,6 +24,11 @@ const watchlistReducer = (state, action) => {
         Movies: state.Movies.map(movie => 
           movie.id === action.payload.id ? { ...movie, watchlisted: !movie.watchlisted } : movie
         )
+      };
+    case 'SET-GENRE':
+      return {
+        ...state,
+        genreFilter:action.payload
       };
     default:
       return state;
