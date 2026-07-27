@@ -1,19 +1,19 @@
 @reference '../index.css';
 
-.movie-card{
+.movie-card {
   max-height: 12em;
   width: 10em;
 }
-.MoviePoster{
+.MoviePoster {
   height: 6em;
   width: 10em;
 }
-.WatchlistMoviePoster{
+.WatchlistMoviePoster {
   height: 5em;
   width: 3em;
 }
 
-.watchlist-status{
+.watchlist-status {
   font-size: 8px;
   @apply font-medium px-2 py-1 rounded-md;
 }
@@ -27,13 +27,122 @@
   transition: transform 0.3s ease-in-out;
 }
 
-.btn-watch{
+.btn-watch {
   @apply bg-green-100 text-green-800;
 }
-.btn-to-watch:hover{
+.btn-to-watch:hover {
   @apply bg-amber-200;
 }
 
-.btn-to-watch{
+.btn-to-watch {
   @apply bg-amber-100 text-amber-900;
+}
+.modal-container {
+  background-color: #ffffff;
+  padding: 15px 5px;
+  max-width: 700px;
+  box-shadow:
+    0 20px 25px -5px rgba(0, 0, 0, 0.2),
+    0 10px 10px -5px rgba(0, 0, 0, 0.1);
+}
+
+.modal-container h1 {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #111827;
+  margin-bottom: 8px;
+}
+
+.modal-container h3 {
+  font-size: 0.9rem;
+  color: #4b5563;
+  line-height: 1.5;
+  margin-bottom: 20px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 15px 0;
+  font-size: 0.9em;
+  font-family: sans-serif;
+  min-width: 400px;
+  overflow: hidden;
+}
+
+thead tr {
+  background-color: #f3f4f6;
+  color: #374151;
+  text-align: left;
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+th,
+td {
+  padding: 12px 15px;
+  text-align: center;
+}
+
+tbody tr {
+  border-bottom: 1px solid #e5e7eb;
+}
+
+tbody tr:nth-of-type(even) {
+  background-color: #f9fafb;
+}
+
+tbody tr:last-of-type {
+  border-bottom: none;
+}
+
+#modal {
+  background-color: rgba(0, 0, 0, 0.7);
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  top: 0;
+  z-index: 10;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  backdrop-filter: blur(4px);
+}
+
+#modal:empty {
+  display: none;
+}
+
+#modal > div {
+  padding: 0;
+  text-align: center;
+  border-radius: 16px;
+  background: #ffffff;
+}
+
+td img {
+  width: 60px;
+  height: 80px;
+  object-fit: cover;
+  border-radius: 6px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.modal-container button {
+  background-color: #111827;
+  color: #ffffff;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 8px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.2s;
+  margin-top: 10px;
+  float: right;
+}
+
+.modal-container button:hover {
+  background-color: #374151;
 }
