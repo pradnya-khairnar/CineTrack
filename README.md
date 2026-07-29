@@ -17,20 +17,20 @@ If you are developing a production application, we recommend using TypeScript wi
 
 #API usage
 -npm run server
-bypassed http://localhost:3000/api with proxy in vit.config.js
+can bypass http://localhost:3000/api with proxy in vit.config.js
 
 ##API Endpoints
 GET:
-Movies List: /movies
-Search by title: /movies?title_like=Inception
-Filter by genre: /movies?genre=Sci-Fi
-Filter by watched status: /movies?watched=true
+Movies List: http://localhost:3000/movies
+Search by title: http://localhost:3000/movies?title_like=Inception
+Filter by genre: http://localhost:3000/movies?genre=Sci-Fi
+Filter by watched status: http://localhost:3000/movies?watched=true
 
 POST:
-Create Movie: /movies
+Create Movie: http://localhost:3000/movies
 
 PATCH
-Update Movie: /movies/1
+Update Movie: http://localhost:3000/movies/`${id}`
 
 DELETE
-Delete Movie: /movies/1
+Delete Movie: http://localhost:3000/movies/`${id}`

@@ -1,12 +1,14 @@
-import Home from "./pages/Home";
-import WatchlistProvider from "./context/WatchlistProvider";
+import { createRouter, RouterProvider } from "@tanstack/react-router";
+import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
+import { routeTree } from "./routeTree.gen";
+
+const router = createRouter({ routeTree });
+const queryClient = new QueryClient();
 
 export default function App() {
   return (
-    <div className="App">
-      <WatchlistProvider>
-        <Home />
-      </WatchlistProvider>
-    </div>
+    <QueryClientProvider client={queryClient}>
+      <RouterProvider router={router}></RouterProvider>
+    </QueryClientProvider>
   );
 }

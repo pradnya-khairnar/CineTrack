@@ -1,38 +1,74 @@
+.contact {
+  max-width: 600px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
 .contact form {
   display: flex;
   flex-direction: column;
-  align-items: center;
-  justify-items: center;
+  align-items: stretch; /* Stretch fields nicely within the container */
+  width: 100%;
 }
 
 .contact input,
 .contact textarea {
-  width: 500px;
-  padding: 8px;
-  border: 2px solid var(--border);
-  border-radius: 5px;
-  margin-bottom: 15px;
-  margin-top: 15px;
+  width: 100%;
+  padding: 12px 16px;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  margin-bottom: 16px;
+  margin-top: 6px;
+  font-size: 0.95rem;
+  background-color: #ffffff;
+  outline: none;
+  transition:
+    border-color 0.2s,
+    box-shadow 0.2s;
 }
 
 .contact textarea {
-  min-height: 200px;
+  min-height: 180px;
+  resize: vertical;
 }
 
 .contact input:focus,
 .contact textarea:focus {
-  border-color: var(--primary);
+  border-color: #111827;
+  box-shadow: 0 0 0 3px rgba(17, 24, 39, 0.08);
 }
 
 .contact input:disabled {
-  background-color: #999;
+  background-color: #f3f4f6;
+  cursor: not-allowed;
 }
 
 .contact h2 {
-  font-family: var(--font);
-  color: var(--secondary);
+  font-family: var(--font, sans-serif);
+  color: #111827;
   text-align: center;
-  margin: 50px;
-  font-weight: normal;
-  font-size: 30px;
+  margin-bottom: 30px;
+  font-weight: 700;
+  font-size: 2rem;
+}
+
+/* Added styling for the submit button to match your modal button */
+.contact button[type="submit"],
+.contact button {
+  background-color: #111827;
+  color: #ffffff;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 8px;
+  font-weight: 500;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background-color 0.2s;
+  margin-top: 10px;
+  width: 100%;
+}
+
+.contact button[type="submit"]:hover,
+.contact button:hover {
+  background-color: #374151;
 }

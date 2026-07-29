@@ -1,5 +1,6 @@
 import { useReducer, useEffect } from "react";
 import { ListContext } from "./ListContext";
+import { useQuery } from "@tanstack/react-query";
 
 const watchlistReducer = (state, action) => {
   switch (action.type) {
@@ -43,26 +44,33 @@ const watchlistReducer = (state, action) => {
 export default function WatchlistProvider({ children }) {
   const [state, dispatch] = useReducer(watchlistReducer, {
     movies: [],
-    loading: true,
     genreFilter: "All",
   });
 
-  useEffect(() => {
-    const fetchMovies = async () => {
-      try {
-        const response = await fetch("http://localhost:3000/movies");
-        const data = await response.json();
-        dispatch({ type: "SET_MOVIES", payload: data });
-      } catch (error) {
-        console.error("Failed to load movies", error);
-      }
-    };
+  const { isLoading, error } = useQuery({
+    queryKey: ["movies"],
+    queryFn: async () => {
+      const response = await fetch("http://localhost:3000/movies");
+      if (!response.ok) throw new Error("Failed to fetch movies");
+      const data = await response.json();
+      dispatch({ type: "SET_MOVIES", payload: data });
+      return data;
+    },
+    staleTime: 30000,
+  });
 
-    fetchMovies();
-  }, []);
+  if (error) {
+    console.error("Failed to load movies", error);
+  }
+
+  const enhancedState = {
+    ...state,
+    isLoading,
+    error,
+  };
 
   return (
-    <ListContext.Provider value={{ state, dispatch }}>
+    <ListContext.Provider value={{ state: enhancedState, dispatch }}>
       {children}
     </ListContext.Provider>
   );
