@@ -14,6 +14,7 @@ import { Route as rootRouteImport } from './routes/__root'
 
 const IndexLazyRouteImport = createFileRoute('/')()
 const ContactLazyRouteImport = createFileRoute('/contact')()
+const FormikLazyRouteImport = createFileRoute('/formik')()
 const WatchlistLazyRouteImport = createFileRoute('/watchlist')()
 
 const IndexLazyRoute = IndexLazyRouteImport.update({
@@ -26,6 +27,11 @@ const ContactLazyRoute = ContactLazyRouteImport.update({
   path: '/contact',
   getParentRoute: () => rootRouteImport,
 } as any).lazy(() => import('./routes/contact.lazy').then((d) => d.Route))
+const FormikLazyRoute = FormikLazyRouteImport.update({
+  id: '/formik',
+  path: '/formik',
+  getParentRoute: () => rootRouteImport,
+} as any).lazy(() => import('./routes/formik.lazy').then((d) => d.Route))
 const WatchlistLazyRoute = WatchlistLazyRouteImport.update({
   id: '/watchlist',
   path: '/watchlist',
@@ -35,30 +41,34 @@ const WatchlistLazyRoute = WatchlistLazyRouteImport.update({
 export interface FileRoutesByFullPath {
   '/': typeof IndexLazyRoute
   '/contact': typeof ContactLazyRoute
+  '/formik': typeof FormikLazyRoute
   '/watchlist': typeof WatchlistLazyRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexLazyRoute
   '/contact': typeof ContactLazyRoute
+  '/formik': typeof FormikLazyRoute
   '/watchlist': typeof WatchlistLazyRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexLazyRoute
   '/contact': typeof ContactLazyRoute
+  '/formik': typeof FormikLazyRoute
   '/watchlist': typeof WatchlistLazyRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
-  fullPaths: '/' | '/contact' | '/watchlist'
+  fullPaths: '/' | '/contact' | '/formik' | '/watchlist'
   fileRoutesByTo: FileRoutesByTo
-  to: '/' | '/contact' | '/watchlist'
-  id: '__root__' | '/' | '/contact' | '/watchlist'
+  to: '/' | '/contact' | '/formik' | '/watchlist'
+  id: '__root__' | '/' | '/contact' | '/formik' | '/watchlist'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
   IndexLazyRoute: typeof IndexLazyRoute
   ContactLazyRoute: typeof ContactLazyRoute
+  FormikLazyRoute: typeof FormikLazyRoute
   WatchlistLazyRoute: typeof WatchlistLazyRoute
 }
 
@@ -78,6 +88,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof ContactLazyRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/formik': {
+      id: '/formik'
+      path: '/formik'
+      fullPath: '/formik'
+      preLoaderRoute: typeof FormikLazyRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/watchlist': {
       id: '/watchlist'
       path: '/watchlist'
@@ -91,6 +108,7 @@ declare module '@tanstack/react-router' {
 const rootRouteChildren: RootRouteChildren = {
   IndexLazyRoute: IndexLazyRoute,
   ContactLazyRoute: ContactLazyRoute,
+  FormikLazyRoute: FormikLazyRoute,
   WatchlistLazyRoute: WatchlistLazyRoute,
 }
 export const routeTree = rootRouteImport

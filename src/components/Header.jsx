@@ -13,6 +13,12 @@ export default function Header() {
 
       <div className="flex items-center gap-3">
         <Link
+          to="/formik"
+          className="text-sm font-medium border border-gray-200/80 bg-white/80 backdrop-blur rounded-lg px-4 py-2 text-gray-700 hover:bg-white hover:border-gray-300 transition duration-200 shadow-sm"
+        >
+          Formik Form
+        </Link>
+        <Link
           to="/watchlist"
           className="text-sm font-medium border border-gray-200/80 bg-white/80 backdrop-blur rounded-lg px-4 py-2 text-gray-700 hover:bg-white hover:border-gray-300 transition duration-200 shadow-sm"
         >

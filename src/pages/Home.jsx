@@ -4,14 +4,11 @@ import SearchBar from "../components/SearchBar";
 import useMovieSearch from "../hooks/useMovieSearch";
 import { ListContext } from "../context/ListContext";
 import GenreFilter from "../components/Genre";
-import Header from "../components/Header";
-import ErrorBoundary from "../components/ErrorBoundary";
 import Error from "../components/Error";
 import Loading from "../components/Loading";
 import { MdRefresh } from "react-icons/md";
 import { useQueryClient } from "@tanstack/react-query";
 import AddMovie from "../components/AddMovie";
-import { ProjectForm } from "../components/ProjectForm";
 
 export default function Home() {
   const { state } = useContext(ListContext);
@@ -52,7 +49,6 @@ export default function Home() {
       <div className="home">
         <SearchBar searchTerm={searchTerm} setSearchTerm={setSearchTerm} />
         <GenreFilter />
-        <ProjectForm></ProjectForm>
         <AddMovie />
         <h1 className="pl-4 text-xs text-gray-600 tracking-wide">
           TRENDING THIS WEEK

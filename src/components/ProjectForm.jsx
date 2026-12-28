@@ -56,7 +56,7 @@ export const ProjectForm = () => {
     <FormikProvider value={formik}>
       <form
         onSubmit={handleSubmit}
-        className="p-6 max-w-xl mx-auto space-y-6 bg-white shadow-md rounded-lg"
+        className="p-6 mt-6 max-w-xl mx-auto space-y-6 bg-white shadow-md rounded-lg"
       >
         <h2 className="text-2xl font-bold text-gray-800">
           Project Configuration Form
